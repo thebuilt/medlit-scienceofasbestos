@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-11-29T10:24:14.376Z",
+    "generatedAt": "2026-11-30T11:35:24.110Z",
     "source": "NCBI E-utilities (PubMed)",
     "terms": [
       "asbestos",
@@ -408,8 +408,8 @@
       "doi": "10.64898/2026.11.11.765995",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43059885/",
       "firstAuthor": "Bruno Giotti",
-      "firstAffiliation": "",
-      "country": "",
+      "firstAffiliation": "Department of Genetics and Genomic Sciences, Icahn School of Medicine at Mount Sinai (ISMMS), New York, NY, 10029, USA.",
+      "country": "United States",
       "language": "eng",
       "termsMatched": [
         "mesothelioma"
