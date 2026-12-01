@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-11-30T11:35:24.110Z",
+    "generatedAt": "2026-12-01T19:16:35.766Z",
     "source": "NCBI E-utilities (PubMed)",
     "terms": [
       "asbestos",
@@ -19,6 +19,23 @@
     "notes": "Keyword matching includes multilingual aliases. Expand TERM_GROUPS in scripts/update_pubmed_data.mjs to add more translations."
   },
   "papers": [
+    {
+      "pmid": "42760438",
+      "title": "ASO Visual Abstract: Prognostic Factors in Peritoneal Mesothelioma Patients Undergoing Cytoreductive Surgery and Hyperthermic Intraperitoneal Chemotherapy: A Systematic Review and Meta-Analysis.",
+      "abstract": "",
+      "journal": "Annals of surgical oncology",
+      "pubDate": "2026-12-01",
+      "year": 2026,
+      "doi": "10.1245/s10434-026-20515-5",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42760438/",
+      "firstAuthor": "Jan Philipp Ramspott",
+      "firstAffiliation": "Department of General, Visceral and Transplant Surgery, University Hospital Muenster, Muenster, Germany. janphilipp.ramspott@gmail.com.",
+      "country": "Germany",
+      "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
+      ]
+    },
     {
       "pmid": "43094114",
       "title": "Folate receptor &#x3b1; as a therapeutic target in cancer: molecular mechanisms, receptor-mediated drug delivery, and translational advances.",
@@ -134,23 +151,6 @@
       "firstAuthor": "Maya Arnould",
       "firstAffiliation": "INSERM, Universit&#xe9; Paris Cit&#xe9;, Sorbonne Universit&#xe9;, Centre de Recherche des Cordeliers, Functional Genomics of Solid Tumors, Paris, France.",
       "country": "France",
-      "language": "eng",
-      "termsMatched": [
-        "mesothelioma"
-      ]
-    },
-    {
-      "pmid": "43061761",
-      "title": "Quality benchmarks in CRS-HIPEC surgery: An 11-year single-center analysis of outcomes, safety, and perioperative performance (2014-2024).",
-      "abstract": "Quality indicators (QIs) are central to safe delivery of cytoreductive surgery with hyperthermic intraperitoneal chemotherapy (CRS-HIPEC), yet program-level benchmarking across tumor types is scarce. To describe the structure, process, and outcome QIs of a single-center CRS-HIPEC program (2014-2024) and to assess temporal trends in cytoreduction completeness, early mortality, length of stay (LOS), renal safety, and multidisciplinary team (MDT) integration against contemporary international benchmarks. A retrospective cohort study of consecutive CRS-HIPEC procedures (2014-2024) was conducted at a Polish tertiary center. Prespecified QIs included complete or near-complete cytoreduction (CC-0/1), 30- and 90-day mortality, LOS, LOS > 10 days, unplanned reoperation, 30-day readmission, MDT uptake, and acute kidney injury (AKI; defined using Kidney Disease: Improving Global Outcomes (KDIGO) serum creatinine criteria). Time trends were displayed with Shewhart charts and funnel plots; Wilson's 95% confidence intervals (95% CIs) were used for proportions. Among 319 procedures (colorectal cancer (CRC) 111; ovarian cancer 87; mesothelioma/other 57; low-grade appendiceal mucinous neoplasm/pseudomyxoma peritonei (LAMN/PMP) 52; gastric cancer 12), the CC-0/1 rate was 93.4% overall (CRC 96.4%; LAMN/PMP 100%; ovarian cancer 90.8%; gastric cancer 91.7%; mesothelioma/other 86.0%). Thirtyand 90-day mortality were 0.6% and 1.6%, respectively; tumor-specific 30-day mortality ranged from 0% to 1.9%. Median LOS fell from 8.6 to 7.4 days (2014-2018 vs 2019-2024), and LOS > 10 days declined from 25.0% to 13.2%. Peritoneal cancer index (PCI) correlated weakly with LOS (Spearman's &#x3c1; = 0.13, p = 0.019), while AKI occurred in 70/308 (22.7%, 95% CI: 18.4-27.7), predominantly stage 1; AKI did not differ by cisplatin exposure (26.0% vs 21.2%, p = 0.389). The proportion of procedures with documented MDT discussion increased to approx. 20-33% after 2018. Over 11 years, a single-center CRS-HIPEC program achieved high-quality cytoreduction with low early mortality and a reduction in LOS, meeting or exceeding contemporary QI standards. Incorporating AKI and MDT uptake into routine audit supports comprehensive, program-level benchmarking.",
-      "journal": "Advances in clinical and experimental medicine : official organ Wroclaw Medical University",
-      "pubDate": "2026-11-20",
-      "year": 2026,
-      "doi": "10.17219/acem/217492",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43061761/",
-      "firstAuthor": "Micha&#x142; Kazanowski",
-      "firstAffiliation": "Department of Surgical Oncology, Lower Silesian Center of Oncology, Pulmonology and Hematology, Wroclaw, Poland.",
-      "country": "Poland",
       "language": "eng",
       "termsMatched": [
         "mesothelioma"
@@ -842,6 +842,23 @@
       "language": "eng",
       "termsMatched": [
         "asbestos"
+      ]
+    },
+    {
+      "pmid": "43061761",
+      "title": "Quality benchmarks in CRS-HIPEC surgery: An 11-year single-center analysis of outcomes, safety, and perioperative performance (2014-2024).",
+      "abstract": "Quality indicators (QIs) are central to safe delivery of cytoreductive surgery with hyperthermic intraperitoneal chemotherapy (CRS-HIPEC), yet program-level benchmarking across tumor types is scarce. To describe the structure, process, and outcome QIs of a single-center CRS-HIPEC program (2014-2024) and to assess temporal trends in cytoreduction completeness, early mortality, length of stay (LOS), renal safety, and multidisciplinary team (MDT) integration against contemporary international benchmarks. A retrospective cohort study of consecutive CRS-HIPEC procedures (2014-2024) was conducted at a Polish tertiary center. Prespecified QIs included complete or near-complete cytoreduction (CC-0/1), 30- and 90-day mortality, LOS, LOS > 10 days, unplanned reoperation, 30-day readmission, MDT uptake, and acute kidney injury (AKI; defined using Kidney Disease: Improving Global Outcomes (KDIGO) serum creatinine criteria). Time trends were displayed with Shewhart charts and funnel plots; Wilson's 95% confidence intervals (95% CIs) were used for proportions. Among 319 procedures (colorectal cancer (CRC) 111; ovarian cancer 87; mesothelioma/other 57; low-grade appendiceal mucinous neoplasm/pseudomyxoma peritonei (LAMN/PMP) 52; gastric cancer 12), the CC-0/1 rate was 93.4% overall (CRC 96.4%; LAMN/PMP 100%; ovarian cancer 90.8%; gastric cancer 91.7%; mesothelioma/other 86.0%). Thirtyand 90-day mortality were 0.6% and 1.6%, respectively; tumor-specific 30-day mortality ranged from 0% to 1.9%. Median LOS fell from 8.6 to 7.4 days (2014-2018 vs 2019-2024), and LOS > 10 days declined from 25.0% to 13.2%. Peritoneal cancer index (PCI) correlated weakly with LOS (Spearman's &#x3c1; = 0.13, p = 0.019), while AKI occurred in 70/308 (22.7%, 95% CI: 18.4-27.7), predominantly stage 1; AKI did not differ by cisplatin exposure (26.0% vs 21.2%, p = 0.389). The proportion of procedures with documented MDT discussion increased to approx. 20-33% after 2018. Over 11 years, a single-center CRS-HIPEC program achieved high-quality cytoreduction with low early mortality and a reduction in LOS, meeting or exceeding contemporary QI standards. Incorporating AKI and MDT uptake into routine audit supports comprehensive, program-level benchmarking.",
+      "journal": "Advances in clinical and experimental medicine : official organ Wroclaw Medical University",
+      "pubDate": "2026-11-01",
+      "year": 2026,
+      "doi": "10.17219/acem/217492",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43061761/",
+      "firstAuthor": "Micha&#x142; Kazanowski",
+      "firstAffiliation": "Department of Surgical Oncology, Lower Silesian Center of Oncology, Pulmonology and Hematology, Wroclaw, Poland.",
+      "country": "Poland",
+      "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
       ]
     },
     {
@@ -2095,23 +2112,6 @@
       "language": "eng",
       "termsMatched": [
         "asbestos"
-      ]
-    },
-    {
-      "pmid": "42760438",
-      "title": "ASO Visual Abstract: Prognostic Factors in Peritoneal Mesothelioma Patients Undergoing Cytoreductive Surgery and Hyperthermic Intraperitoneal Chemotherapy: A Systematic Review and Meta-Analysis.",
-      "abstract": "",
-      "journal": "Annals of surgical oncology",
-      "pubDate": "2026-09-18",
-      "year": 2026,
-      "doi": "10.1245/s10434-026-20515-5",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42760438/",
-      "firstAuthor": "Jan Philipp Ramspott",
-      "firstAffiliation": "Department of General, Visceral and Transplant Surgery, University Hospital Muenster, Muenster, Germany. janphilipp.ramspott@gmail.com.",
-      "country": "Germany",
-      "language": "eng",
-      "termsMatched": [
-        "mesothelioma"
       ]
     },
     {
