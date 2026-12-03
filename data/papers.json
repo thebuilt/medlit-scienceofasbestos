@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-01T19:16:35.766Z",
+    "generatedAt": "2026-12-03T00:28:37.316Z",
     "source": "NCBI E-utilities (PubMed)",
     "terms": [
       "asbestos",
@@ -34,6 +34,40 @@
       "language": "eng",
       "termsMatched": [
         "mesothelioma"
+      ]
+    },
+    {
+      "pmid": "43117638",
+      "title": "Budget impact of the regulatory shift from weight-based to flat dosing of PD-1 inhibitors: a Portuguese multicentre real-world simulation study.",
+      "abstract": "Regulatory changes from weight-based to flat dosing of immune check point inhibitors may have simplified prescribing, preparation, and administration. However, fixed doses may increase drug consumption and expenditure in populations with low body weights. The aim of the study was to evaluate excess drug expenditure in Portugal resulting from the regulatory shift from weight-based dosing to flat dosing of pembrolizumab and nivolumab. A retrospective multicenter simulation study was conducted using individual real-world data from adults treated with pembrolizumab or nivolumab for labelled oncological indications in 12 Portuguese hospitals between 1 January and 30 June 2024. Patients treated in clinical trials, receiving combination nivolumab-ipilimumab therapy, or diagnosed with mesothelioma were excluded. For each patient, body weight, drug, administration schedule, and number of administrations were collected. Two scenarios were simulated: a flat-dose and a weight-based regimen matched to the administration interval. Pembrolizumab doses were 200&#xa0;mg every 3&#xa0;weeks or 400&#xa0;mg every 6&#xa0;weeks versus 2&#xa0;mg/kg and 4&#xa0;mg/kg, respectively. Nivolumab doses were 240&#xa0;mg every 2&#xa0;weeks or 480&#xa0;mg every 4&#xa0;weeks versus 3&#xa0;mg/kg and 6&#xa0;mg/kg, respectively. Direct drug costs were estimated using September 2025 Portuguese public acquisition prices per milligram, assuming complete use of vial contents. The study included 1357 patients; 1043 (76.9%) received pembrolizumab and 314 (23.1%) nivolumab. Median body weight was 67.1&#xa0;kg (interquartile range 59.0-78.0). Pembrolizumab recipients received 4610 administrations. Flat dosing corresponded to 1,043,000&#xa0;mg and an estimated cost of 25.46 million euros, compared with 717,075&#xa0;mg and 17.50 million euros with weight-based dosing. Thus, flat dosing generated 325,925 additional milligrams and 7.96 million euros excess expenditure, a 45.5% increase. Nivolumab recipients received 1,608 administrations. Flat dosing corresponded to 567,300&#xa0;mg and 5.64 million euros, versus 498,959&#xa0;mg and 4.96 million euros with weight-based dosing, resulting in 68,400 additional milligrams and 0.68 million euros excess expenditure (13.7%). Flat dosing of pembrolizumab and nivolumab was associated with substantial excess drug use and expenditure, especially for pembrolizumab. Dosing policies for high-cost PD-1 inhibitors should preserve pharmacologically justified weight-based options and incorporate formal budget-impact assessments.",
+      "journal": "International journal of clinical pharmacy",
+      "pubDate": "2026-12-01",
+      "year": 2026,
+      "doi": "10.1007/s11096-026-02237-6",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43117638/",
+      "firstAuthor": "Sara Machado",
+      "firstAffiliation": "Departamento de Farm&#xe1;cia, Farmacologia e Tecnologias de Sa&#xfa;de, Faculdade de Farmacia, Universidade de Lisboa, Lisbon, Portugal.",
+      "country": "Portugal",
+      "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
+      ]
+    },
+    {
+      "pmid": "43121692",
+      "title": "Ovarian Cancer Burden Attributable to High Body Mass Index and Occupational Asbestos Exposure in China and Globally, 1990-2021: Trend, Projection, and Mendelian Randomization Analyses.",
+      "abstract": "High body mass index (HBMI) and occupational asbestos exposure (OEA) are established risk factors for ovarian cancer (OC), yet their long-term burden trajectories and causal relevance remain incompletely characterized. This study evaluates the global and Chinese (1990-2021) burden of OC attributable to HBMI (&#x2265;30 kg/m) and OEA, and integrates Mendelian randomization (MR) to examine whether genetically proxied modifiable exposures are plausibly causally associated with OC risk. Using GBD 2021 data, we analyzed age-standardized rates (ASRs) of disability-adjusted life years (DALYs), deaths, years lived with disability (YLDs), and years of life lost (YLLs) for OC attributable to HBMI and OEA. Joinpoint regression, decomposition analysis, and Bayesian age-period-cohort projection were applied. Two-sample MR analyses were conducted for 77 exposures using summary statistics from the Ovarian Cancer Association Consortium (25,509 cases and 40,941 controls of European ancestry), with Benjamini-Hochberg correction for multiple testing. The HBMI-attributable OC burden rose globally, with a disproportionately rapid increase in China (EAPC in ASMR: 5.02%). Decomposition analysis attributed more than 60% of China's increase to epidemiological risk shifts. In contrast, the OEA-attributable burden declined globally. Projections indicated a widening China-global gap by 2036, although these estimates are model-dependent. MR provided genetic evidence consistent with potential causal associations for adiposity traits, while fresh fruit intake and magnesium showed exploratory protective associations after correction for multiple testing. China faces a rising modeled burden of HBMI-attributable OC, underscoring the need for targeted obesity-prevention strategies. The global decline in OEA-attributable burden provides a model for occupational policy. Exploratory MR findings suggest that selected anthropometric and dietary traits warrant further investigation, but confirmation with multiplicity correction, robust pleiotropy assessment, multivariable MR, and ancestry-diverse data is required before clinical or nutritional recommendations can be made.",
+      "journal": "International journal of women's health",
+      "pubDate": "2026-11-26",
+      "year": 2026,
+      "doi": "10.2147/IJWH.S634551",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43121692/",
+      "firstAuthor": "Weipeng He",
+      "firstAffiliation": "Department of Gynecology, The First Affiliated Hospital of Sun Yat-Sen University, Guangzhou, Guangdong, People's Republic of China.",
+      "country": "China",
+      "language": "eng",
+      "termsMatched": [
+        "asbestos"
       ]
     },
     {
