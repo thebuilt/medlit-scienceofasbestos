@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T00:28:37.316Z",
+    "generatedAt": "2026-12-04T03:11:36.009Z",
     "source": "NCBI E-utilities (PubMed)",
     "terms": [
       "asbestos",
@@ -54,6 +54,23 @@
       ]
     },
     {
+      "pmid": "43130317",
+      "title": "Pressurized intrathoracic aerosol chemotherapy associated with total pleurectomy in the treatment of pleural mesothelioma with malignant pleural effusion: technical description in IDEAL stage 2a.",
+      "abstract": "Malignant pleural effusion and pleural mesothelioma are conditions associated with poor prognosis, frequently diagnosed at advanced stages and associated with significant impairment of quality of life. Treatment is predominantly palliative and includes pleurodesis and indwelling pleural catheters, although more invasive surgical procedures may be indicated in selected patients. In this context, pressurized intrathoracic aerosol chemotherapy (PITAC), derived from experience with pressurized intraperitoneal aerosol chemotherapy (PIPAC), has emerged as a locoregional strategy capable of promoting homogeneous drug distribution and greater tissue penetration within the pleural cavity. This study reports the initial experience with PITAC combined with total pleurectomy in the treatment of a case of localized pleural mesothelioma. This was a single-case structured according to the IDEAL 2a framework and conducted at Hospital Universit&#xe1;rio Oswaldo Cruz (HUOC-UPE) following multidisciplinary evaluation and informed consent. A 51-year-old woman with localized right pleural mesothelioma, no evidence of distant metastases, and adequate functional status was selected for the procedure. Under general anesthesia and one-lung ventilation, total pleurectomy and mediastinal lymphadenectomy were performed through thoracotomy. Subsequently, two thoracoscopic ports were placed, allowing inspection of the pleural cavity and administration of the chemotherapy. The pleural cavity was insufflated with CO2 to a pressure of 8 mmHg, followed by nebulization of cisplatin (7.5 mg/m&#xb2;) and doxorubicin (1.5 mg/m&#xb2;), for approximately 2.5 minutes each, at a pressure of 350 psi. The drugs were maintained within the pleural cavity for 30 minutes under continuous CO2 pressure to promote homogeneous distribution and tissue penetration. Biosafety measures were implemented to minimize the surgical team's exposure to chemotherapeutic aerosols. At the end of the procedure, the cavity was drained and thoracic drains were placed. The procedure was technically feasible, with no intraoperative complications related to the equipment or aerosol leakage. Postoperatively, the patient was successfully extubated on the first postoperative day and received transfusions of packed red blood cells on the first and third postoperative days. One chest tube was removed on the third day, and the patient was transferred from the intensive care unit to the ward on the fifth day. The second chest tube remained in place until postoperative day 14, when the air leak had resolved and the patient was discharged. On postoperative day 18, the patient developed dry cough and an isolated fever, with imaging findings suggestive of pneumonia. She required readmission and treatment with intravenous piperacillin/tazobactam for 10 days, with complete resolution of the infection. Adjuvant systemic chemotherapy with cisplatin and pemetrexed was initiated on postoperative day 44. During the subsequent eight months of follow-up, she remained under outpatient care without further complications. The combination of PITAC with total pleurectomy proved to be technically feasible and safe in the present case, with no intraoperative complications related to aerosolization. These findings document the applicability of the technique in localized pleural mesothelioma. However, given that this is a single case, it is not possible to determine the incremental oncological benefit resulting from the combination of the two strategies, nor to establish a survival benefit or superiority over existing therapies when used as standalone treatments. Prospective studies involving larger patient cohorts and longer follow-up are warranted to establish the role of PITAC in this setting.",
+      "journal": "Revista do Colegio Brasileiro de Cirurgioes",
+      "pubDate": "2026-11-27",
+      "year": 2026,
+      "doi": "10.1590/0100-6991e-2026000526-en",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130317/",
+      "firstAuthor": "Wolfgang William Schmidt Aguiar",
+      "firstAffiliation": "- Hospital Universit&#xe1;rio Oswaldo Cruz (UPE) - Recife - PE - Brasil.",
+      "country": "Brazil",
+      "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
+      ]
+    },
+    {
       "pmid": "43121692",
       "title": "Ovarian Cancer Burden Attributable to High Body Mass Index and Occupational Asbestos Exposure in China and Globally, 1990-2021: Trend, Projection, and Mendelian Randomization Analyses.",
       "abstract": "High body mass index (HBMI) and occupational asbestos exposure (OEA) are established risk factors for ovarian cancer (OC), yet their long-term burden trajectories and causal relevance remain incompletely characterized. This study evaluates the global and Chinese (1990-2021) burden of OC attributable to HBMI (&#x2265;30 kg/m) and OEA, and integrates Mendelian randomization (MR) to examine whether genetically proxied modifiable exposures are plausibly causally associated with OC risk. Using GBD 2021 data, we analyzed age-standardized rates (ASRs) of disability-adjusted life years (DALYs), deaths, years lived with disability (YLDs), and years of life lost (YLLs) for OC attributable to HBMI and OEA. Joinpoint regression, decomposition analysis, and Bayesian age-period-cohort projection were applied. Two-sample MR analyses were conducted for 77 exposures using summary statistics from the Ovarian Cancer Association Consortium (25,509 cases and 40,941 controls of European ancestry), with Benjamini-Hochberg correction for multiple testing. The HBMI-attributable OC burden rose globally, with a disproportionately rapid increase in China (EAPC in ASMR: 5.02%). Decomposition analysis attributed more than 60% of China's increase to epidemiological risk shifts. In contrast, the OEA-attributable burden declined globally. Projections indicated a widening China-global gap by 2036, although these estimates are model-dependent. MR provided genetic evidence consistent with potential causal associations for adiposity traits, while fresh fruit intake and magnesium showed exploratory protective associations after correction for multiple testing. China faces a rising modeled burden of HBMI-attributable OC, underscoring the need for targeted obesity-prevention strategies. The global decline in OEA-attributable burden provides a model for occupational policy. Exploratory MR findings suggest that selected anthropometric and dietary traits warrant further investigation, but confirmation with multiplicity correction, robust pleiotropy assessment, multivariable MR, and ancestry-diverse data is required before clinical or nutritional recommendations can be made.",
@@ -83,6 +100,23 @@
       "firstAffiliation": "Department of Pharmaceutics, MB School of Pharmaceutical Sciences, Mohan Babu University, Tirupati, Andhra Pradesh, India.",
       "country": "India",
       "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
+      ]
+    },
+    {
+      "pmid": "43126614",
+      "title": "[Efficacy and safety of cytoreductive surgery combined with hyperthermic intraperitoneal chemotherapy in 328 patients with peritoneal mesothelioma].",
+      "abstract": "To investigate the efficacy and safety of cytoreductive surgery (CRS) combined with hyperthermic intraperitoneal chemotherapy (HIPEC) in the treatment of peritoneal mesothelioma (PeM).This was a descriptive case series study. Inclusion criteria were: (1) pathologically confirmed PeM with complete clinicopathological and follow-up data; (2) Karnofsky performance status (KPS) score &#x2265; 60; (3) peripheral white blood cell count &#x2265; 3.5&#xd7;10&#x2079;/L and platelet count &#x2265; 80 &#xd7; 10&#x2079;/L; (4) adequate liver and renal function and, adequate cardiopulmonary and other major organ function to tolerate prolonged major surgery. Patients with distant metastases on preoperative routine examination or radiologically diagnosed obvious mesenteric contracture were excluded. According to the above criteria, the clinicopathological data of 328 patients with PeM who underwent CRS+HIPEC in our group from May 2005 to November 2025 were retrospectively analyzed. Of these, 177 (54.0%) were female and 151 (46.0%) were male, with a median age of 55 (range, 14-77) years. Histologically, 259 (79.0%) were epithelioid, 59 (18.0%) were biphasic, and 10 (3.0%) were sarcomatoid. Vascular tumor emboli was positive in 51 (15.5%) cases, lymph node metastasis was positive in 42 (12.8%) cases, and preoperative CA125 was elevated in 175 (53.4%) cases. All patients underwent CRS+HIPEC performed by a specialized peritoneal oncology team. After laparotomy, the peritoneal cavity was thoroughly explored, the peritoneal cancer index (PCI) was assessed, and maximal cytoreductive surgery was performed according to the standard peritonectomy procedure, with the completeness of cytoreduction (CC) score evaluated. After CRS, open HIPEC was administered. The main HIPEC regimens included cisplatin 120 mg + docetaxel 120 mg, cisplatin 120 mg + mitomycin C 30 mg, or cisplatin 120 mg alone. All patients received a single intraoperative HIPEC without postoperative repeated HIPEC. The primary endpoint was overall survival (OS). Secondary endpoints included the incidence of serious adverse events (SAE), distribution of clinicopathological characteristics, and CRS+HIPEC-related surgical parameters. The Kaplan-Meier method was used to plot survival curves, and the Cox proportional hazards regression model was used for multivariate survival analysis to screen independent prognostic factors.Among the 328 patients with PeM, the median PCI was 27 (0-39), 226 (68.9%) patients had PCI &#x2265; 20, and 189 (57.6%) patients achieved completeness of cytoreduction (CC) 0-1. With a median follow-up time of 29.4 (95%CI: 26.4-32.4) months, the median overall survival was 34.8 (95%CI: 25.8-43.8) months. The incidence of perioperative SAE was 29.0% (95/328), and perioperative mortality rate was 0.9% (3/328). Multivariate Cox analysis identified 12 independent prognostic factors: age (HR=1.750, 95%CI: 1.2332.484,=0.002), Karnofsky performance status (KPS) score (HR=0.416, 95%CI: 0.2510.687,=0.001), pathological type (HR=1.464, 95%CI: 1.0052.135,=0.047), lymph node metastasis (HR=2.114, 95%CI: 1.3313.359,=0.002), Ki-67 index (HR=2.125, 95%CI: 1.2183.707,=0.008), preoperative CA19-9 (HR=2.061, 95%CI: 1.0504.046,=0.036), preoperative CA125 (HR=1.529, 95%CI: 1.0692.188,=0.020), PCI score (HR=1.543, 95%CI: 1.0262.319,=0.037), CC score (HR=1.600, 95%CI: 1.0862.358,=0.018), intraoperative red blood cell transfusion volume (HR=1.433, 95%CI: 1.0132.027,=0.042), intraoperative ascites volume (HR=1.484, 95%CI: 1.0382.121,=0.030) and perioperative SAE (HR=2.010, 95%CI: 1.4142.858,<0.001).CRS+HIPEC is associated with favorable overall survival in patients with PeM, with acceptable perioperative safety.",
+      "journal": "Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery",
+      "pubDate": "2026-11-25",
+      "year": 2026,
+      "doi": "10.3760/cma.j.cn441530-20260104-00005",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126614/",
+      "firstAuthor": "X L Liang",
+      "firstAffiliation": "Department of Peritoneal Oncology, Beijing Tsinghua Changgung Hospital, School of Clinical Medicine, Tsinghua Medicine, Tsinghua University, Beijing 102218, China.",
+      "country": "China",
+      "language": "chi",
       "termsMatched": [
         "mesothelioma"
       ]
@@ -276,6 +310,23 @@
       "termsMatched": [
         "asbestos",
         "chrysotile"
+      ]
+    },
+    {
+      "pmid": "43129600",
+      "title": "Medical Thoracoscopy for Undiagnosed Exudative Pleural Effusion at a Tertiary Centre in Eastern India: Diagnostic Yield and Aetiological Spectrum.",
+      "abstract": "Persistent exudative pleural effusion after conventional evaluation is diagnostically challenging in settings where tuberculosis and malignancy coexist. We evaluated the diagnostic yield, aetiological spectrum, thoracoscopic appearances, tissue diagnosis and recorded complications of semirigid medical thoracoscopy. From October 2022 to March 2024, 1,228 patients underwent diagnostic thoracentesis; 580 had exudative effusions. After pleural-fluid cytology and microbiology, thoracic imaging and bronchoscopy when indicated, 165 remained undiagnosed and underwent semirigid medical thoracoscopy with pleural biopsy. Histopathology, tissue cartridge-based nucleic acid amplification testing (CBNAAT), and lineage-directed immunohistochemistry were integrated for final diagnosis. A conclusive diagnosis was obtained in 156/165 patients (94.5%; 95% CI 90.0%-97.1%), while a specific malignant or tuberculous diagnosis was established in 153 (92.7%). Malignancy accounted for 92 (55.8%) and pleural tuberculosis for 61 (37.0%); 30 tuberculosis cases were microbiologically confirmed by tissue CBNAAT, including six with rifampicin resistance, and 31 were clinically diagnosed from compatible granulomatous pleural histopathology with clinical-radiological correlation. Three patients had chronic non-specific pleuritis, and nine remained inconclusive. Immunohistochemistry was performed on 96 malignant or suspicious specimens and established 92 final malignant diagnoses, predominantly primary lung adenocarcinoma (43), metastatic adenocarcinoma (34) and malignant mesothelioma (7). All 11 pleural mass lesions were malignant, and all 11 sago-grain appearances were tuberculous. No complication was recorded in 115 patients (69.7%). Semirigid medical thoracoscopy provided high diagnostic yield in carefully selected patients with persistently undiagnosed exudative pleural effusion. Thoracoscopic morphology was clinically informative, but definitive classification depended on integrated histopathological, microbiological and immunohistochemical assessment.",
+      "journal": "Nigerian medical journal : journal of the Nigeria Medical Association",
+      "pubDate": "2026-11-19",
+      "year": 2026,
+      "doi": "10.71480/nmj.v67i6.1630",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129600/",
+      "firstAuthor": "Susayan Konar",
+      "firstAffiliation": "Department of Pulmonary Medicine, Indira Gandhi Institute of Medical Sciences, Sheikhpura, Patna 800014, Bihar, India.",
+      "country": "India",
+      "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
       ]
     },
     {
@@ -820,8 +871,8 @@
       "doi": "10.64898/2026.10.28.762702",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43060261/",
       "firstAuthor": "Reyisa Bughda",
-      "firstAffiliation": "",
-      "country": "",
+      "firstAffiliation": "Division of Cancer Biology, Institute of Cancer Research, London, United Kingdom.",
+      "country": "United Kingdom",
       "language": "eng",
       "termsMatched": [
         "mesothelioma"
@@ -7728,7 +7779,7 @@
     },
     {
       "pmid": "42021029",
-      "title": "An autopsy case of malignant pleural mesothelioma presenting with an elevated G-CSF level and neutrophil-predominant pleural effusion.",
+      "title": "An Autopsy Case of Malignant Pleural Mesothelioma Presenting with an Elevated G-CSF Level and Neutrophil-predominant Pleural Effusion.",
       "abstract": "A 77-year-old man was admitted with respiratory failure. Chest computed tomography revealed right pleural thickening and pleural effusion. A cytological examination of the pleural fluid showed a predominance of neutrophils without any malignant findings. The peripheral white blood cell count increased to a maximum of 74,070/&#x3bc;L. Laboratory tests revealed that the serum level of granulocyte colony-stimulating factor (G-CSF) was 268 pg/mL. The autopsy findings indicated malignant pleural mesothelioma. The clinical course was consistent with that of G-CSF-producing malignant pleural mesothelioma. This is a rare case of desmoplastic malignant pleural mesothelioma that clinically mimicked a G-CSF-producing tumor and empyema.",
       "journal": "Internal medicine (Tokyo, Japan)",
       "pubDate": "2026-04-21",
@@ -8554,14 +8605,14 @@
     },
     {
       "pmid": "41922240",
-      "title": "A Case of Pulmonary Asbestosis Presenting with Polymyalgia Rheumatica: A Case Report.",
-      "abstract": "An 83-year-old male patient with pulmonary asbestosis was admitted to our hospital with a subacute onset of arthromyalgia affecting the shoulder girdles. He had a history of moderate asbestos exposure in the earlier part of his occupation and was diagnosed with pulmonary asbestosis at 65 years of age. The patient exhibited recent-onset stiffness and myalgia of the shoulder and finger joints. Joint ultrasound findings showed bilateral long head biceps, resulting in a diagnosis of polymyalgia rheumatica (PMR) according to the European League Against Rheumatism/American College of Rheumatology (EULAR/ACR) classification criteria for PMR. Steroid treatment resolved the musculoskeletal symptoms.",
+      "title": "Pulmonary Asbestosis Presenting with Polymyalgia Rheumatica.",
+      "abstract": "An 83-year-old male patient with pulmonary asbestosis was admitted to our hospital with a subacute onset of arthromyalgia affecting the shoulder girdles. He had a history of moderate asbestos exposure in the earlier part of his occupation and was diagnosed with pulmonary asbestosis at 65 years of age. The patient exhibited recent-onset stiffness and myalgia of the shoulder and finger joints. Joint ultrasound findings showed bilateral long head biceps, resulting in a diagnosis of polymyalgia rheumatica (PMR) according to the European League Against Rheumatism/American College of Rheumatology classification criteria for PMR. Steroid treatment resolved the musculoskeletal symptoms.",
       "journal": "Internal medicine (Tokyo, Japan)",
       "pubDate": "2026-03-31",
       "year": 2026,
       "doi": "10.2169/internalmedicine.6996-25",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41922240/",
-      "firstAuthor": "Kiysohi Migita",
+      "firstAuthor": "Kiyoshi Migita",
       "firstAffiliation": "Department of Rheumatology, St Francisco Hospital, Japan.",
       "country": "Japan",
       "language": "eng",
