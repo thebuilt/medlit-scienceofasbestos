@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04T03:11:36.009Z",
+    "generatedAt": "2026-12-05T10:42:18.220Z",
     "source": "NCBI E-utilities (PubMed)",
     "terms": [
       "asbestos",
@@ -19,6 +19,25 @@
     "notes": "Keyword matching includes multilingual aliases. Expand TERM_GROUPS in scripts/update_pubmed_data.mjs to add more translations."
   },
   "papers": [
+    {
+      "pmid": "43140033",
+      "title": "Exploring the Toxic Effects of Mineral Fibers and Arsenic Present in Northern Nevada: An Environmental Health Perspective.",
+      "abstract": "This multidisciplinary study evaluated the carcinogenic potential of erionite fibers found in high concentrations in naturally occurring outcrops in northern Nevada, as well as the carcinogenic potential of tremolite-asbestos fibers that are less prevalent across the region. Fiber cytotoxicity was assessed alone or in combination with sodium arsenite detected in groundwater wells using human and mouse mesothelial cells. Carcinogenesis was evaluated in vivo using wild-type (WT) and heterozygous Bap1 mutant (Bap1) mice. BRCA1 associated protein 1 (BAP1) is a tumor suppressor that regulates DNA repair and cell death. Erionite and tremolite-asbestos fibers significantly reduced cell viability in a dose-dependent manner. The amount of arsenic present in groundwater wells was not independently cytotoxic and did not increase fiber-induced cytotoxicity in vitro. In vivo, erionite fibers induced mesothelioma in 60% of WT mice and 90% of Bap1&#xa0;mice. Our studies indicate that fibers naturally present in northern Nevada are carcinogenic. Individuals living nearby erionite-bearing volcanic rocks may be at higher risk of developing mesothelioma and possibly other diseases because these types of rocks are widely distributed and easily erodible to form secondary sources of exposure. Risk may be higher for individuals carrying germline mutations of BAP1 or other tumor suppressor genes.",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "pubDate": "2026-12-04",
+      "year": 2026,
+      "doi": "10.1002/advs.78231",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140033/",
+      "firstAuthor": "Michele Carbone",
+      "firstAffiliation": "University of Hawaii Cancer Center, Honolulu, Hawaii, US.",
+      "country": "United States",
+      "language": "eng",
+      "termsMatched": [
+        "asbestos",
+        "mesothelioma",
+        "tremolite"
+      ]
+    },
     {
       "pmid": "42760438",
       "title": "ASO Visual Abstract: Prognostic Factors in Peritoneal Mesothelioma Patients Undergoing Cytoreductive Surgery and Hyperthermic Intraperitoneal Chemotherapy: A Systematic Review and Meta-Analysis.",
@@ -48,6 +67,23 @@
       "firstAuthor": "Sara Machado",
       "firstAffiliation": "Departamento de Farm&#xe1;cia, Farmacologia e Tecnologias de Sa&#xfa;de, Faculdade de Farmacia, Universidade de Lisboa, Lisbon, Portugal.",
       "country": "Portugal",
+      "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
+      ]
+    },
+    {
+      "pmid": "43137999",
+      "title": "TROP2 immunohistochemistry shows widespread expression in breast carcinomas, benign breast lesions, and many non-breast carcinomas.",
+      "abstract": "Sacituzumab govitecan (SG), a trophoblast cell-surface antigen 2 (TROP2)-targeted antibody-drug conjugate, was initially approved for metastatic triple-negative breast cancer (TNBC) and later for hormone receptor-positive human epidermal growth factor receptor 2-negative breast cancer. The approval did not require a companion diagnostic assay for TROP2 expression. We aimed to establish TROP2 expression in a spectrum of benign and malignant breast lesions and in carcinomas at other body sites. We evaluated TROP2 immunohistochemical (IHC) expression in 6 cohorts of breast lesions: benign and noninvasive breast diagnoses (n&#x2009;=&#x2009;60), luminal breast cancers (n&#x2009;=&#x2009;44), TNBC (n&#x2009;=&#x2009;245), TNBC with low proliferation (n&#x2009;=&#x2009;50), invasive lobular carcinomas (n&#x2009;=&#x2009;50), and a consecutive breast cancer cohort (n&#x2009;=&#x2009;146). Tumors from the cervix (n&#x2009;=&#x2009;62), endometrium (n=&#x2009;34), ovary (n&#x2009;=&#x2009;85), vulva (n&#x2009;=&#x2009;95), pancreas (n&#x2009;=&#x2009;19), stomach (n&#x2009;=&#x2009;12), bladder (n&#x2009;=&#x2009;58), lung (n&#x2009;=&#x2009;28), colon (n&#x2009;=&#x2009;29), and mesothelium (n&#x2009;=&#x2009;43) were also evaluated. TROP2 was expressed in 528 of 535 (99%) breast carcinomas and all benign epithelial breast lesions, with nearly universal strong staining, except in metaplastic breast carcinomas (MBC), with only 38% showing diffuse strong staining. TROP2 was also expressed in most carcinomas from other body sites but was less frequent in colonic adenocarcinomas (71%) and malignant mesotheliomas (53%). Strong, diffuse TROP2 expression is observed in benign breast epithelium and across all major breast carcinomas, suggesting routine TROP2 IHC testing is unlikely to be informative before SG therapy, with further studies required for MBC. TROP2 is widely expressed in non-breast carcinomas, limiting its diagnostic utility. Variable TROP2 expression in colonic adenocarcinoma and mesothelioma also warrants further study.",
+      "journal": "American journal of clinical pathology",
+      "pubDate": "2026-12-01",
+      "year": 2026,
+      "doi": "10.1093/ajcp/aqag141",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137999/",
+      "firstAuthor": "Haley Corbin",
+      "firstAffiliation": "Department of Pathology, University of Pittsburgh School of Medicine, Pittsburgh, PA, United States.",
+      "country": "United States",
       "language": "eng",
       "termsMatched": [
         "mesothelioma"
