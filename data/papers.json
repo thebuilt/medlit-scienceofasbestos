@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T10:42:18.220Z",
+    "generatedAt": "2026-12-06T10:23:31.779Z",
     "source": "NCBI E-utilities (PubMed)",
     "terms": [
       "asbestos",
@@ -19,6 +19,23 @@
     "notes": "Keyword matching includes multilingual aliases. Expand TERM_GROUPS in scripts/update_pubmed_data.mjs to add more translations."
   },
   "papers": [
+    {
+      "pmid": "43143296",
+      "title": "Vehicle-Induced Resuspension Behaviour of Elongate Mineral Particles from Unsealed Gravel Roads.",
+      "abstract": "Fibrous elongate mineral particles (EMPs), including carcinogenic asbestos fibres and erionite, may become airborne through vehicle-induced resuspension from unsealed gravel roads. However, their resuspension behaviour under varying field conditions remains poorly characterised. This study used a trailer-based mobile sampling approach to investigate the effects of sampling height, road surface moisture content, and vehicle speed on airborne fibrous EMP concentrations along an unsealed gravel road in New Zealand. Samples were analysed using scanning electron microscopy with energy-dispersive X-ray spectroscopy and transmission electron microscopy. Fibrous EMP concentrations decreased exponentially with increasing sampling height, decreased with increasing surface moisture content following a power-law relationship, and increased exponentially with vehicle speed. Under the driest and highest-speed scenario examined with minor extrapolation, the model estimated a concentration of 2.45 fibre cmat 1.5 m above ground level. Fibrous EMPs showed stronger empirical responses to surface moisture content and vehicle speed than non-fibrous EMPs and total suspended particles under the investigated conditions. However, because the compared particle fractions differed in both size and morphology, these differences cannot be attributed specifically to elongated particle shape. Morphological analysis showed that 87% of identified fibrous EMPs were shorter than 5 &#x3bc;m, and airborne fibrous mordenite was confirmed in samples collected along the road investigated. These findings provide field-based evidence that fibrous EMPs exhibit distinct resuspension responses and highlight the need for particle-specific consideration in future modelling of road dust and fibrous EMP emissions and exposure assessment.",
+      "journal": "Environmental pollution (Barking, Essex : 1987)",
+      "pubDate": "2026-12-05",
+      "year": 2026,
+      "doi": "10.1016/j.envpol.2026.129699",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143296/",
+      "firstAuthor": "Shuoyu Chen",
+      "firstAffiliation": "Department of Civil and Environmental Engineering, Faculty of Engineering and Design, Private Bag 92019, Auckland 1142, New Zealand. Electronic address: charles.chen@auckland.ac.nz.",
+      "country": "New Zealand",
+      "language": "eng",
+      "termsMatched": [
+        "asbestos"
+      ]
+    },
     {
       "pmid": "43140033",
       "title": "Exploring the Toxic Effects of Mineral Fibers and Arsenic Present in Northern Nevada: An Environmental Health Perspective.",
@@ -325,6 +342,23 @@
       "firstAuthor": "Anjelica Cardenas",
       "firstAffiliation": "Department of Radiation Oncology, David Geffen School of Medicine at University of California Los Angeles (UCLA), Los Angeles, CA, USA.",
       "country": "United States",
+      "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
+      ]
+    },
+    {
+      "pmid": "43140736",
+      "title": "Baseline and early on-treatment immune profiling in patients with pleural mesothelioma on dual immune checkpoint inhibition.",
+      "abstract": "Pleural mesothelioma (PM) has limited treatment options. Only a minority of patients achieve durable clinical benefit from dual immune checkpoint inhibition (ICI), and biomarkers of response are lacking. In this study, we used RNA sequencing to characterise the tumour microenvironment (TME) at baseline and early on treatment and explored its associations with response to dual ICI. Patients with PM treated in second-line with nivolumab/ipilimumab &#xb1; UV1 telomerase peptide vaccine underwent tumour biopsies at baseline and week 5. Bulk RNA sequencing was performed, followed by differential gene expression, Hallmark gene set enrichment analyses, xCell cell-type deconvolution, and evaluation of a four-gene inflammatory signature (), each explored in relation to objective response and durable disease control (objective response or stable disease lasting &#x2265; 24 weeks). Survival analyses were performed to evaluate associations with the ImmuneScore and the four-gene inflammatory signature. Bulk RNA sequencing was successfully performed in 31 baseline and 23 week 5 biopsies (17 paired). At baseline, interferon/inflammatory Hallmark gene sets were enriched in objective responders. For durable disease control, inflammatory/interferon gene sets were positively enriched, and cell-cycle/proliferation gene sets negatively enriched; only the latter remained after excluding objective responders. Unsupervised hierarchical clustering identified an immune-enriched/stromal-low and a stromal-enriched/immune-poor TME cluster at baseline, and a similar, less distinct pattern at week 5. Four of five objective responders at baseline, and all three objective responders at week 5, were in the immune-enriched cluster. Objective responders showed higher xCell-derived ImmuneScore and four-gene inflammatory signature scores at both time points, and higher CD8T-cell scores and lower StromaScore at baseline only. Neither baseline ImmuneScore nor the four-gene signature was associated with overall survival. Longitudinal analyses of 17 paired biopsies demonstrated an increase in ImmuneScore in most patients, while changes in StromaScore were heterogeneous. An immune-enriched/stromal-low TME pattern, high four-gene inflammatory signature scores and enrichment of inflammatory/interferon gene sets were associated with objective response to dual ICI in PM. These exploratory findings require validation in larger cohorts. https://clinicaltrials.gov/study/NCT04300244",
+      "journal": "Frontiers in immunology",
+      "pubDate": "2026-11-20",
+      "year": 2026,
+      "doi": "10.3389/fimmu.2026.1874331",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140736/",
+      "firstAuthor": "Solfrid Thunold",
+      "firstAffiliation": "Dept of Oncology, Oslo University Hospital, Oslo,&#xa0;Norway.",
+      "country": "Norway",
       "language": "eng",
       "termsMatched": [
         "mesothelioma"
