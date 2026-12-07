@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T10:23:31.779Z",
+    "generatedAt": "2026-12-07T11:33:22.189Z",
     "source": "NCBI E-utilities (PubMed)",
     "terms": [
       "asbestos",
@@ -19,6 +19,23 @@
     "notes": "Keyword matching includes multilingual aliases. Expand TERM_GROUPS in scripts/update_pubmed_data.mjs to add more translations."
   },
   "papers": [
+    {
+      "pmid": "43144571",
+      "title": "Production, characterization andelectrically triggered drug release of electroactive hydrogel.",
+      "abstract": "Pemetrexed disodium 2.5 hydrate (PEM) is a vital compound in treating pleural mesothelioma and non-small cell lung cancer. However, conventional delivery methods often lead to widespread distribution of the drug beyond the targeted area, causing adverse side effects. Addressing this challenge, the utilization of electricity-sensitive hydrogels presents a promising solution. In this study, we focused on leveraging an electroactive hydrogel system to controlled release of PEM. The electroactive hydrogels were fabricated using photopolymerization followed by chemical oxidation techniques. The PEM-loaded and unloaded hydrogels were characterized using a variety of techniques, including FT-IR, TGA, SEM, electrochemical and swelling ratios. Electrically triggered drug release profile of PEM loaded hydrogel into PBS saline and on HCT-116 cells was also investigated. Drug delivery studies showed that electrically stimulated release percentage was ca. 7-fold more than passive release. Drug release from EAHs was also evaluated using BEAS-2B and HCT-116 cell lines. Empty EAHs were found to be well tolerated by BEAS-2B cells, demonstrating the biocompatibility of the system, whereas PEM@EAHs significantly reduced cell viability after 48&#x2009;h. In HCT-116 cells, electrically triggered PEM release from PEM-loaded EAHs did not result in a significant change in global cell viability; however, a pronounced reduction in cell density was observed in regions adjacent to the electrical probes, indicating localized drug release. It can be foreseen that the newly developed drug delivery system has the potential of an alternative tool for controlled release of pemetrexed.",
+      "journal": "Journal of biomaterials science. Polymer edition",
+      "pubDate": "2026-12-06",
+      "year": 2026,
+      "doi": "10.1080/09205063.2026.2768939",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144571/",
+      "firstAuthor": "Zeynep Sude &#xc7;ifciba&#x15f;&#x131;",
+      "firstAffiliation": "Faculty of Science, Chemistry Department, Gebze Technical University, Kocaeli, T&#xfc;rkiye.",
+      "country": "",
+      "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
+      ]
+    },
     {
       "pmid": "43143296",
       "title": "Vehicle-Induced Resuspension Behaviour of Elongate Mineral Particles from Unsealed Gravel Roads.",
