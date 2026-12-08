@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-07T11:33:22.189Z",
+    "generatedAt": "2026-12-08T13:13:19.302Z",
     "source": "NCBI E-utilities (PubMed)",
     "terms": [
       "asbestos",
@@ -19,6 +19,40 @@
     "notes": "Keyword matching includes multilingual aliases. Expand TERM_GROUPS in scripts/update_pubmed_data.mjs to add more translations."
   },
   "papers": [
+    {
+      "pmid": "43147461",
+      "title": "Biphasic mesothelioma of the tunica vaginalis in an adult bull detected at slaughter.",
+      "abstract": "Primary testicular neoplasms are rare in cattle. Mesothelioma in this species is frequently described on the serosal surfaces of the abdominal and pleural cavities, whereas involvement of the tunica vaginalis is poorly documented. This report describes the case of a four-year-old Braford bull slaughtered under the Brazilian Federal Inspection Service, which presented marked enlargement of the left scrotal sac during ante-mortem examination. At post-mortem examination, abundant serosanguineous fluid was released following incision of the scrotal sac, together with extensive neoplastic proliferation involving the left testicle. Histopathological examination revealed diffuse loss of testicular architecture associated with a malignant neoplastic proliferation composed of markedly pleomorphic polygonal and spindle-shaped cells arranged in pseudoglandular patterns and solid sheets, with 15 mitotic figures per 2.37&#xa0;mm&#xb2;. Immunohistochemically, the neoplastic cells exhibited strong immunoreactivity for cytokeratin and vimentin, a Ki-67 proliferative index of approximately 20%, and no immunoreactivity for the other markers evaluated. The anatomopathological and immunohistochemical findings confirmed the diagnosis of biphasic mesothelioma of the tunica vaginalis. This report contributes to expanding the current knowledge of this neoplasm in cattle and highlights the importance of integrating abattoir inspection with accurate anatomopathological diagnosis.",
+      "journal": "Veterinary research communications",
+      "pubDate": "2026-12-07",
+      "year": 2026,
+      "doi": "10.1007/s11259-026-11648-9",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147461/",
+      "firstAuthor": "Aline Bielak Dos Santos",
+      "firstAffiliation": "Laboratory of Animal Pathology, Program in Bioexperimentation, School of Agricultural Sciences, Innovation and Business, University of Passo Fundo (UPF), Passo Fundo, Rio Grande do Sul, Brazil. 194636@upf.br.",
+      "country": "Brazil",
+      "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
+      ]
+    },
+    {
+      "pmid": "43147426",
+      "title": "Functional and transcriptomic characterization of the strigolactone analogs in malignant mesothelioma.",
+      "abstract": "Malignant mesothelioma (MM) is an aggressive malignancy with limited therapeutic options, highlighting the need for novel small-molecule scaffolds with distinct and potentially multitarget mechanisms of action. Strigolactones (SLs), carotenoid-derived phytohormones, have emerged as bioactive compounds with anticancer, anti-inflammatory, and redox-modulatory properties. Here, we evaluated the cytotoxic and mechanistic effects of four structurally distinct SL analogues-(&#xb1;)GR24, (&#xb1;)EGO10, 4-Br-debranone, and an indanone-derived analogue (IND)-in four human MM cell lines (NCI-H2452, NCI-H2052, MSTO-211H, and NCI-H28) and the non-malignant mesothelial cell line MeT-5A. EGO10 exhibited the most consistent growth-inhibitory activity across the MM panel, with IC&#x2085;&#x2080; values of 12.3-20.1 &#xb5;M, and showed a comparatively more favorable cytotoxicity profile than IND. In MSTO-211H cells, EGO10 induced concentration- and time-dependent caspase-3/7 activation and markedly increased the early apoptotic population after 24&#xa0;h. Cell-cycle analysis revealed only modest redistribution without prominent arrest, while mitochondrial membrane-potential analysis showed increased cell death accompanied by limited mitochondrial depolarization. Exploratory single-cell RNA sequencing following 6&#xa0;h of EGO10 treatment revealed differences in transcriptional profiles between the control and EGO10 libraries, including positive enrichment of hypoxia- and epithelial-mesenchymal transition-associated gene sets and negative enrichment of E2F target and G2/M checkpoint signatures. Descriptive module-score analysis further indicated higher apoptosis-, reactive oxygen species (ROS)-response-, and ferroptosis-associated scores in the EGO10-treated library. Collectively, these findings identify EGO10 as an active SL scaffold in MM, with functional assays supporting apoptosis-associated cytotoxicity and exploratory single-cell transcriptomic analyses identifying oxidative stress- and ferroptosis-associated signatures, a profile that can be exploited in subsequent structural optimization.",
+      "journal": "Functional & integrative genomics",
+      "pubDate": "2026-12-07",
+      "year": 2026,
+      "doi": "10.1007/s10142-026-02153-y",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147426/",
+      "firstAuthor": "Tunc Tuncel",
+      "firstAffiliation": "Health Institutes of Turkiye, Turkiye Biotechnology Institute, Ankara, 06270, Turkey.",
+      "country": "Turkey",
+      "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
+      ]
+    },
     {
       "pmid": "43144571",
       "title": "Production, characterization andelectrically triggered drug release of electroactive hydrogel.",
@@ -39,14 +73,14 @@
     {
       "pmid": "43143296",
       "title": "Vehicle-Induced Resuspension Behaviour of Elongate Mineral Particles from Unsealed Gravel Roads.",
-      "abstract": "Fibrous elongate mineral particles (EMPs), including carcinogenic asbestos fibres and erionite, may become airborne through vehicle-induced resuspension from unsealed gravel roads. However, their resuspension behaviour under varying field conditions remains poorly characterised. This study used a trailer-based mobile sampling approach to investigate the effects of sampling height, road surface moisture content, and vehicle speed on airborne fibrous EMP concentrations along an unsealed gravel road in New Zealand. Samples were analysed using scanning electron microscopy with energy-dispersive X-ray spectroscopy and transmission electron microscopy. Fibrous EMP concentrations decreased exponentially with increasing sampling height, decreased with increasing surface moisture content following a power-law relationship, and increased exponentially with vehicle speed. Under the driest and highest-speed scenario examined with minor extrapolation, the model estimated a concentration of 2.45 fibre cmat 1.5 m above ground level. Fibrous EMPs showed stronger empirical responses to surface moisture content and vehicle speed than non-fibrous EMPs and total suspended particles under the investigated conditions. However, because the compared particle fractions differed in both size and morphology, these differences cannot be attributed specifically to elongated particle shape. Morphological analysis showed that 87% of identified fibrous EMPs were shorter than 5 &#x3bc;m, and airborne fibrous mordenite was confirmed in samples collected along the road investigated. These findings provide field-based evidence that fibrous EMPs exhibit distinct resuspension responses and highlight the need for particle-specific consideration in future modelling of road dust and fibrous EMP emissions and exposure assessment.",
+      "abstract": "Fibrous elongate mineral particles (EMPs), including carcinogenic asbestos fibres and erionite, may become airborne through vehicle-induced resuspension from unsealed gravel roads. However, their resuspension behaviour under varying field conditions remains poorly characterised. This study used a trailer-based mobile sampling approach to investigate the effects of sampling height, road surface moisture content, and vehicle speed on airborne fibrous EMP concentrations along an unsealed gravel road in New Zealand. Samples were analysed using scanning electron microscopy with energy-dispersive X-ray spectroscopy and transmission electron microscopy. Fibrous EMP concentrations decreased exponentially with increasing sampling height, decreased with increasing surface moisture content following a power-law relationship, and increased exponentially with vehicle speed. Under the driest and highest-speed scenario examined with minor extrapolation, the model estimated a concentration of 2.45 fibre cmat 1.5&#x202f;m above ground level. Fibrous EMPs showed stronger empirical responses to surface moisture content and vehicle speed than non-fibrous EMPs and total suspended particles under the investigated conditions. However, because the compared particle fractions differed in both size and morphology, these differences cannot be attributed specifically to elongated particle shape. Morphological analysis showed that 87% of identified fibrous EMPs were shorter than 5&#x202f;&#x3bc;m, and airborne fibrous mordenite was confirmed in samples collected along the road investigated. These findings provide field-based evidence that fibrous EMPs exhibit distinct resuspension responses and highlight the need for particle-specific consideration in future modelling of road dust and fibrous EMP emissions and exposure assessment.",
       "journal": "Environmental pollution (Barking, Essex : 1987)",
       "pubDate": "2026-12-05",
       "year": 2026,
       "doi": "10.1016/j.envpol.2026.129699",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43143296/",
       "firstAuthor": "Shuoyu Chen",
-      "firstAffiliation": "Department of Civil and Environmental Engineering, Faculty of Engineering and Design, Private Bag 92019, Auckland 1142, New Zealand. Electronic address: charles.chen@auckland.ac.nz.",
+      "firstAffiliation": "Department of Civil and Environmental Engineering, Faculty of Engineering and Design, Private Bag 92019, Auckland, 1142, New Zealand. Electronic address: charles.chen@auckland.ac.nz.",
       "country": "New Zealand",
       "language": "eng",
       "termsMatched": [
@@ -70,6 +104,23 @@
         "asbestos",
         "mesothelioma",
         "tremolite"
+      ]
+    },
+    {
+      "pmid": "43150509",
+      "title": "Complete versus near-complete cytoreduction in malignant peritoneal mesothelioma: A retrospective cohort study.",
+      "abstract": "Cytoreductive surgery (CRS) combined with hyperthermic intraperitoneal chemotherapy (HIPEC) is the standard treatment for malignant peritoneal mesothelioma (MPM). This study compared clinicopathological factors and outcomes in patients who achieved complete (CCR 0) and near-complete (CCR 1) cytoreduction. We retrospectively analyzed 27 patients with MPM who underwent CRS and HIPEC between January 2008 and August 2023. Clinicopathological variables, Peritoneal Cancer Index (PCI), complications (Clavien-Dindo), recurrence, and overall survival were compared between the CCR 0 and CCR 1 groups. Survival was evaluated with the Kaplan-Meier method and log-rank test, and Cox regression was used to adjust for PCI. The CCR 0 (n&#x2005;=&#x2005;19) and CCR 1 (n&#x2005;=&#x2005;8) groups had similar demographic characteristics and complication rates. Patients with CCR 1 had higher PCI scores (22.2 vs 14.5, P&#x2005;=&#x2005;.02), and T3/T4 disease was more common in this group (50.0% vs 15.8%, P&#x2005;=&#x2005;.142). Recurrence rates were 47.4% and 25.0%, respectively (P&#x2005;=&#x2005;.405). Median overall survival was 67 months in the CCR 0 group and 4 months in the CCR 1 group (log-rank P&#x2005;=&#x2005;.156). The hazard ratio for death in the CCR 1 group was 2.10 (95% CI: 0.73-6.07) and 1.97 (95% CI: 0.67-5.80) after adjustment for PCI. Near-complete cytoreduction was associated with a higher tumor burden than complete cytoreduction, but recurrence and overall survival did not differ significantly between the groups. Because of the small sample size, these results should be interpreted with caution. Complete cytoreduction should remain the surgical goal whenever feasible.",
+      "journal": "Medicine",
+      "pubDate": "2026-12-04",
+      "year": 2026,
+      "doi": "10.1097/MD.0000000000051802",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150509/",
+      "firstAuthor": "Cem Azili",
+      "firstAffiliation": "Division of Surgical Oncology, Department of General Surgery, Ankara University Faculty of Medicine, Ankara, Turkey.",
+      "country": "Turkey",
+      "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
       ]
     },
     {
@@ -240,6 +291,23 @@
       "language": "eng",
       "termsMatched": [
         "asbestos",
+        "mesothelioma"
+      ]
+    },
+    {
+      "pmid": "43151086",
+      "title": "Case Report: Complete histopathological response in a patient with pleural mesothelioma.",
+      "abstract": "We present a patient with pleural mesothelioma (PM), epithelioid subtype, who achieved a complete histopathological response following second-line treatment with the immune checkpoint inhibitor (ICI) pembrolizumab in combination with lenvatinib, a tyrosine kinase inhibitor that targets multiple anti-angiogenic pathways. Following first-line chemotherapy, disease progression was observed, and the patient started second-line treatment with pembrolizumab and lenvatinib. After the fourth cycle, a near-complete radiologic response was achieved. The near-complete response persisted until the 22cycle, when the patient unfortunately died. The patient had an overall survival of 16.8 months from the start of second-line treatment and 27.9 months from initial diagnosis. Autopsy revealed that the cause of death was a myocardial infarction, possibly related to the treatment, although the definitive cause could not be established. Furthermore, the autopsy did not identify viable mesothelioma cells in any of the examined tissues, demonstrating a complete histopathological response. This is the first reported complete histopathological response in PM achieved without prior surgical intervention. Complete responses in PM remain exceptionally rare, with only two previously reported, both following surgical resection and treatment with ICIs. Together, these cases highlight the potential of ICI-based therapy to induce profound and durable responses in a small subset of patients.",
+      "journal": "Frontiers in oncology",
+      "pubDate": "2026-11-23",
+      "year": 2026,
+      "doi": "10.3389/fonc.2026.1999530",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43151086/",
+      "firstAuthor": "D M Bokma",
+      "firstAffiliation": "Department of Thoracic Oncology, Netherlands Cancer Institute, Amsterdam,&#xa0;Netherlands.",
+      "country": "Netherlands",
+      "language": "eng",
+      "termsMatched": [
         "mesothelioma"
       ]
     },
