@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T13:13:19.302Z",
+    "generatedAt": "2026-12-09T14:52:31.201Z",
     "source": "NCBI E-utilities (PubMed)",
     "terms": [
       "asbestos",
@@ -19,6 +19,23 @@
     "notes": "Keyword matching includes multilingual aliases. Expand TERM_GROUPS in scripts/update_pubmed_data.mjs to add more translations."
   },
   "papers": [
+    {
+      "pmid": "43153957",
+      "title": "[Atypical presentation of malignant pleural mesothelioma as a chest wall mass].",
+      "abstract": "",
+      "journal": "Semergen",
+      "pubDate": "2026-12-08",
+      "year": 2026,
+      "doi": "10.1016/j.semerg.2026.102890",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153957/",
+      "firstAuthor": "A J Fern&#xe1;ndez Vicente",
+      "firstAffiliation": "Centro de Salud Soria Rural. SACYL, Soria, Espa&#xf1;a.",
+      "country": "",
+      "language": "spa",
+      "termsMatched": [
+        "mesothelioma"
+      ]
+    },
     {
       "pmid": "43147461",
       "title": "Biphasic mesothelioma of the tunica vaginalis in an adult bull detected at slaughter.",
@@ -172,6 +189,23 @@
       "language": "eng",
       "termsMatched": [
         "mesothelioma"
+      ]
+    },
+    {
+      "pmid": "43154713",
+      "title": "Chronic Cough and Unilateral Pleural Thickening in a 65-Year-Old Woman From an Asbestos-Endemic Region.",
+      "abstract": "A 65-year-old woman who did not smoke presented with a 6-month history of persistent dry cough and chronic exertional dyspnea (modified Medical Research Council dyspnea scale grade 1). Her medical history was significant for hypertension, diabetes mellitus, and a long-standing history of frequent recurrent respiratory infections. She was a lifelong resident of an area in Turkey (Elmadag) where environmental asbestos exposure is endemic. Given this environmental background, her imaging findings of left-sided pleural thickening and volume loss had been clinically monitored for several decades as asbestos-related pleuroparenchymal disease.",
+      "journal": "Chest",
+      "pubDate": "2026-12-01",
+      "year": 2026,
+      "doi": "10.1016/j.chest.2026.06.043",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154713/",
+      "firstAuthor": "Ahmet Melih &#x15e;ahin",
+      "firstAffiliation": "Department of Pulmonary Medicine, Dr. Hulusi Alatas Elmadag State Hospital, Ankara, Turkey. Electronic address: ahmelihsahin@gmail.com.",
+      "country": "Turkey",
+      "language": "eng",
+      "termsMatched": [
+        "asbestos"
       ]
     },
     {
