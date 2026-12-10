@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-09T14:52:31.201Z",
+    "generatedAt": "2026-12-10T16:51:51.453Z",
     "source": "NCBI E-utilities (PubMed)",
     "terms": [
       "asbestos",
@@ -19,6 +19,24 @@
     "notes": "Keyword matching includes multilingual aliases. Expand TERM_GROUPS in scripts/update_pubmed_data.mjs to add more translations."
   },
   "papers": [
+    {
+      "pmid": "43160785",
+      "title": "Asbestos-related benign interstitial and pleural radiological abnormalities: key differential diagnoses and potential pitfalls.",
+      "abstract": "Asbestos exposure is linked to a spectrum of pulmonary and pleural diseases, including interstitial fibrosis, asbestosis, pleural plaques and diffuse pleural thickening (DPT). Therefore, it is crucial for patient management to accurately recognise and classify these radiological findings to distinguish them from malignant or inflammatory processes. This review summarises imaging findings and clinical considerations in asbestos-related thoracic disease, emphasising high-resolution computed tomography (HRCT) as the reference standard. Benign interstitial alterations, including round atelectasis, parenchymal bands and early asbestosis, are common in individuals with prolonged exposure. HRCT allows precise characterisation, distinguishing stable changes from progressive fibrosis during follow-up examinations. Pleural abnormalities are frequent, with pleural plaques serving as markers of exposure, often discovered incidentally on chest radiographs. In advanced stages, plaques may coexist with DPT, reducing thoracic wall elasticity and potentially causing restrictive lung disease. Differential diagnosis is challenging, as many asbestos-related findings mimic other conditions, including chronic inflammatory diseases and pleural tumours. Optimal management of asbestos-exposed individuals requires a multidisciplinary approach integrating clinical assessment, occupational history and imaging surveillance. HRCT is particularly valuable for detecting subtle or early lesions and guiding longitudinal follow-up. Ongoing surveillance and awareness of atypical presentations are essential for accurate diagnosis and effective monitoring of disease progression.",
+      "journal": "BMJ open respiratory research",
+      "pubDate": "2026-12-09",
+      "year": 2026,
+      "doi": "10.1136/bmjresp-2025-004094",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160785/",
+      "firstAuthor": "Elisa Baratella",
+      "firstAffiliation": "Radiology Unit, Department of Medical Surgical and Health Sciences, University Hospital of Cattinara, Trieste, Italy.",
+      "country": "Italy",
+      "language": "eng",
+      "termsMatched": [
+        "asbestos",
+        "asbestosis"
+      ]
+    },
     {
       "pmid": "43153957",
       "title": "[Atypical presentation of malignant pleural mesothelioma as a chest wall mass].",
