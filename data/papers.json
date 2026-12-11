@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T16:51:51.453Z",
+    "generatedAt": "2026-12-11T18:10:37.662Z",
     "source": "NCBI E-utilities (PubMed)",
     "terms": [
       "asbestos",
@@ -35,6 +35,23 @@
       "termsMatched": [
         "asbestos",
         "asbestosis"
+      ]
+    },
+    {
+      "pmid": "43166024",
+      "title": "Normothermic intraperitoneal chemotherapy as an essential part of PM treatment.",
+      "abstract": "Management of peritoneal metastases (PM) remains challenging despite cytoreductive surgery (CRS) and hyperthermic intraperitoneal chemotherapy (HIPEC). This study evaluates the safety and efficacy of normothermic intraperitoneal chemotherapy - long term (NIPEC-LT) as part of bidirectional chemotherapy (BC). We retrospectively analysed 209 p.m. patients treated with CRS&#xa0;+&#xa0;HIPEC followed by systemic chemotherapy and/or NIPEC-LT via an implanted port between 2015 and 2023. Clinicopathological data, adverse events, and survival outcomes were assessed. The cohort included malignant peritoneal mesothelioma (28.2%), pseudomyxoma peritonei (22.5%), and ovarian carcinoma (15.3%). Complete cytoreduction (CC0-1) was achieved in 69.4% of patients. Seventy-nine percent received combined systemic and intraperitoneal therapy. Completion of NIPEC-LT was associated with significantly longer survival. Docetaxel plus carboplatin was the most common regimen. Catheter-related complications occurred in 18.7% but were manageable. CC score and NIPEC-LT completion were independent prognostic factors. NIPEC-LT appears to be a feasible and safe component of multimodal treatment strategies following CRS&#xa0;+&#xa0;HIPEC. While bidirectional chemotherapy may contribute to improved locoregional control and survival in selected patients with peritoneal malignancies, the independent therapeutic efficacy and survival contribution of NIPEC-LT remain to be validated in prospective randomized trials.",
+      "journal": "Surgical oncology",
+      "pubDate": "2026-12-09",
+      "year": 2026,
+      "doi": "10.1016/j.suronc.2026.102627",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166024/",
+      "firstAuthor": "Bing Li",
+      "firstAffiliation": "Department of Peritoneal Surface Oncology, Beijing Tsinghua Changgung HospitaI, SchooI of Clinical Medicine, Tsinghua University, Beijing, China.",
+      "country": "China",
+      "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
       ]
     },
     {
@@ -258,6 +275,24 @@
       "language": "eng",
       "termsMatched": [
         "asbestos"
+      ]
+    },
+    {
+      "pmid": "43168663",
+      "title": "Case Report: Primary pericardial mesothelioma with prolonged disease control following platinum-pemetrexed and sintilimab.",
+      "abstract": "Pericardial mesothelioma is a rare, highly aggressive, and fatal malignant tumor. This case report describes a 50-year-old man with a significant smoking history and no asbestos exposure, who was diagnosed with pericardial mesothelioma via open thoracic pericardial biopsy two months after pericardial effusion presented as his first clinical manifestation. The patient received a total of six cycles of systemic immunochemotherapy (pemetrexed 500 mg/mon day 1, cisplatin 35 mg/mon days 1 and 2, and sintilimab [trade name: Daboshu, an immune checkpoint inhibitor targeting programmed cell death protein 1 (PD-1)] 200 mg on day 1, administered every 3 weeks), followed by six additional cycles of maintenance therapy with sintilimab 200 mg on day 1, administered every 4 weeks. The combination of sintilimab and platinum-pemetrexed chemotherapy demonstrated effective anti-tumor activity with no prominent side effects. To date, the duration of disease remission has exceeded 18 months, and the patient remains in good physical condition. This case provides preliminary clinical experience regarding the use of PD-1 inhibitors combined with platinum-pemetrexed chemotherapy for primary pericardial mesothelioma.",
+      "journal": "Frontiers in oncology",
+      "pubDate": "2026-11-26",
+      "year": 2026,
+      "doi": "10.3389/fonc.2026.1967177",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168663/",
+      "firstAuthor": "Dan-Juan Li",
+      "firstAffiliation": "Department of Oncology, Nanfang Hospital, Southern Medical University, Guangzhou, Guangdong, China.",
+      "country": "China",
+      "language": "eng",
+      "termsMatched": [
+        "asbestos",
+        "mesothelioma"
       ]
     },
     {
@@ -616,6 +651,23 @@
       "firstAuthor": "Shihori Kouda",
       "firstAffiliation": "Department of Molecular Pathology, Division of Health Sciences, Graduate School of Medicine, The University of Osaka, Suita 565-0871, Japan.",
       "country": "Japan",
+      "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
+      ]
+    },
+    {
+      "pmid": "43167123",
+      "title": "The utility of GATA binding protein 3 in the workup of serous effusions.",
+      "abstract": "GATA binding protein 3 (GATA3) is a transcription factor that has been widely used to detect carcinomas of breast or urothelial origin in surgical pathology and cytologic specimens. However, its expression in other neoplasms may limit specificity in effusion cytology. In addition, although reported to react with a subset of mesothelioma, its reaction with reactive mesothelium is not clearly defined. In this study, we aimed to evaluate the utility of GATA3 in the workup of effusions. We retrospectively analyzed 250 cytology effusion specimens (pleural, peritoneal, and pericardial) on which GATA3 was performed on cell blocks as part of its workup. Positivity was defined as nuclear staining in greater than 5% of cells, and GATA3 expression was scored using a combined system incorporating staining intensity and extent. GATA3 was positive in 54% of cases, with strong nuclear positivity detected in 96/100 (96%) breast carcinoma and 12/14 (86%) urothelial carcinoma cases. Other neoplasms that showed nuclear positivity include 8/37 (21%) lung adenocarcinomas, 4/21 (19%) M&#xfc;llerian carcinomas, 1/4 (25%) pancreatic carcinomas, and 1/1 (100%) T-cell lymphoma. Most importantly, 12/23 (52%) mesotheliomas were GTAT3 positive, whereas reactive mesothelial cells were predominantly negative (35/36, 97%). Based on our findings, GATA3 is a highly sensitive marker for breast and urothelial carcinomas. However, it lacks in specificity as it is expressed in other neoplasms, including mesothelioma. Therefore, when interpreting GATA3 expression in effusions to assign tumor origin, a complete panel of immunohistochemical stains is recommended in addition to the clinical and radiologic correlation.",
+      "journal": "Journal of the American Society of Cytopathology",
+      "pubDate": "2026-11-17",
+      "year": 2026,
+      "doi": "10.1016/j.jasc.2026.11.002",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167123/",
+      "firstAuthor": "Amel Ahmed",
+      "firstAffiliation": "Department of Pathology, University Hospitals Cleveland Medical Center, Case Western Reserve University School of Medicine, Cleveland, Ohio; Faculty of Medicine, Department of Histology and Cell Biology, Assiut University, Assiut, Egypt. Electronic address: amel.ahmed@aun.edu.eg.",
+      "country": "Egypt",
       "language": "eng",
       "termsMatched": [
         "mesothelioma"
