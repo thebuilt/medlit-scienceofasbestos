@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-11T18:10:37.662Z",
+    "generatedAt": "2026-12-12T16:54:22.667Z",
     "source": "NCBI E-utilities (PubMed)",
     "terms": [
       "asbestos",
@@ -19,6 +19,41 @@
     "notes": "Keyword matching includes multilingual aliases. Expand TERM_GROUPS in scripts/update_pubmed_data.mjs to add more translations."
   },
   "papers": [
+    {
+      "pmid": "43172534",
+      "title": "Breathing someone else's war: armed conflict as a transboundary cardiovascular exposure.",
+      "abstract": "Armed conflicts release complex mixtures of pollutants, including fine particulate matter (PM2.5), nitrogen oxides, sulfur dioxide, carbon monoxide, volatile organic compounds, heavy metals, asbestos, and micro- and nanoplastics. Although secondary to the direct human toll of war, these emissions are an under-recognized cardiovascular risk factor. In this narrative review, we summarize evidence from satellite observations, trajectory modeling, and ground-based monitoring of the war in Ukraine, together with historical data from the 1991 Kuwait oil fires, the 2020 Chernobyl Exclusion Zone wildfires, and military burn pits, showing that part of the conflict-related pollutant burden crosses national borders. Because PM2.5 is associated with cardiovascular mortality without an identified safe threshold, even modest increments in exposure may translate into attributable events when applied to large populations. We describe the pathophysiological pathways linking these pollutants to hypertension, atherosclerosis, myocardial infarction, arrhythmias, heart failure, and stroke, and we examine how pollution interacts with psychosocial stress, heat, displacement, and disrupted health care within the exposome framework. We also discuss the main uncertainties: incomplete emission inventories, limited source attribution, and the absence of studies measuring cardiovascular outcomes in populations exposed across borders. Finally, we propose a research agenda and practical measures for clinicians and health systems, including cross-border air-quality monitoring, pollution alerts for high-risk patients, assessment of autonomic function, and continuity of cardiovascular care for displaced people. Conflict-derived pollution should be counted among the cardiovascular costs of war.",
+      "journal": "Current problems in cardiology",
+      "pubDate": "2026-12-11",
+      "year": 2026,
+      "doi": "10.1016/j.cpcardiol.2026.103531",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172534/",
+      "firstAuthor": "Federica Moscucci",
+      "firstAffiliation": "Department of Clinical Medicine, Life, Health and Environmental Sciences, University of L'Aquila, Piazzale Salvatore Tommasi 1, 67100 L'Aquila, Italy; Geriatric Unit, Department of Internal Medicine and Medical Specialties, Azienda Ospedaliera Universitaria Policlinico Umberto I, Viale del Policlinico 155, 00185 Rome, Italy. Electronic address: federica.moscucci@graduate.univaq.it.",
+      "country": "Italy",
+      "language": "eng",
+      "termsMatched": [
+        "asbestos"
+      ]
+    },
+    {
+      "pmid": "43172724",
+      "title": "Large neck mass as the sole clinical presentation of mesothelioma.",
+      "abstract": "Mesothelioma is a malignant neoplasm arising from mesothelial cells, most commonly in the pleura, and is strongly linked to asbestos exposure with a long latency period. Presentation outside the chest is unusual, and an initial neck mass is especially rare and difficult to diagnose. We report a case of a man in his 50s who presented with a right-sided neck mass leading to a diagnosis of mesothelioma. He received chemotherapy and underwent a radical right neck dissection, achieving a complete response. Three years and 8&#x2009;months later, surveillance imaging identified a new right lower lobe lung nodule, confirmed as keratinising squamous cell carcinoma. The patient underwent right lower lobe lobectomy with mediastinal lymph node dissection. Surgical pathology confirmed keratinising squamous cell carcinoma stage IIA, for which he was started on adjuvant chemotherapy, with the most recent PET scan showing no evidence of active disease.",
+      "journal": "BMJ case reports",
+      "pubDate": "2026-12-10",
+      "year": 2026,
+      "doi": "10.1136/bcr-2026-275084",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172724/",
+      "firstAuthor": "Serkalem Getewey Abebe",
+      "firstAffiliation": "Internal Medicine, Henry Ford Health System, Detroit, Michigan, USA sabebe2@hfhs.org.",
+      "country": "United States",
+      "language": "eng",
+      "termsMatched": [
+        "asbestos",
+        "mesothelioma"
+      ]
+    },
     {
       "pmid": "43160785",
       "title": "Asbestos-related benign interstitial and pleural radiological abnormalities: key differential diagnoses and potential pitfalls.",
@@ -176,6 +211,24 @@
       ]
     },
     {
+      "pmid": "43173929",
+      "title": "Asbestos- and Erionite-Associated Mesothelioma: Inflammation, Iron Homeostasis and Ferroptosis from Fiber Injury to Therapeutic Targeting.",
+      "abstract": "Asbestos and erionite can persist in tissues for years. This narrative review uses mineral type, cell identity and disease stage to distinguish post-exposure mesothelial protection from selective ferroptosis induction in established tumors. In a crocidolite-plus-iron culture model, SV40-immortalized mesothelial cells internalized CD63-positive particles from a polyethylene glycol-precipitated macrophage fraction and showed increased probe-accessible Fe(II) signal and DNA damage markers. Donor iron was not traced, contributions from co-isolated material were not excluded, and ferritin dependence of the damage was not tested. The mechanistic sequence comes from studies by one group. The targeted search identified no independent replication or corresponding erionite experiment. In established mesothelioma models, genetic and pharmacological perturbations reveal context-dependent sensitivity to ferroptosis induction. These findings define distinct translational endpoints: sustained tissue protection and lower disease risk after exposure, and selective tumor killing with tolerable normal-tissue effects after diagnosis.",
+      "journal": "Cancers",
+      "pubDate": "2026-12-03",
+      "year": 2026,
+      "doi": "10.3390/cancers18233879",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173929/",
+      "firstAuthor": "Donghui Wang",
+      "firstAffiliation": "First Clinical Medical College, Gansu University of Chinese Medicine, Lanzhou 730000, China.",
+      "country": "China",
+      "language": "eng",
+      "termsMatched": [
+        "asbestos",
+        "mesothelioma"
+      ]
+    },
+    {
       "pmid": "42760438",
       "title": "ASO Visual Abstract: Prognostic Factors in Peritoneal Mesothelioma Patients Undergoing Cytoreductive Surgery and Hyperthermic Intraperitoneal Chemotherapy: A Systematic Review and Meta-Analysis.",
       "abstract": "",
@@ -296,6 +349,24 @@
       ]
     },
     {
+      "pmid": "43175806",
+      "title": "Peritoneal Epithelioid Mesothelioma in a Virginia Opossum () from Wisconsin, USA.",
+      "abstract": "Reports of neoplasia in wildlife are increasing. Here, we present a unique case of an epithelioid mesothelioma with cutaneous metastasis in a Virginia opossum () from Wisconsin, USA diagnosed via necropsy, histopathology, and immunohistochemistry. Significant gross findings included the absence of subcutaneous, visceral, peri-renal and epicardial adipose stores, subcutaneous edema, ascites, shaggy to nodular tan material on the surface of the diaphragm, abdominal wall, omentum, mesentery, liver, spleen, kidney and adrenal glands, a 7.5 cm &#xd7; 4 cm cutaneous mass on the left flank and enlarged abdominal lymph nodes. Histopathology showed neoplastic mesothelial cells in the diaphragm, spleen, liver, kidney, adrenal gland, mesentery, lymph node, and skin. Neoplastic cells showed immunoreactivity with calretinin, Wilms' tumor 1, cytokeratin AE1/AE3 and vimentin V9. The spread of the neoplasm to the skin likely occurred through the abdominal wall. Though exposure to asbestos is associated with mesothelioma in humans, its role in the development of mesothelioma in wildlife is not well understood. This report adds to the species range of mesotheliomas in wildlife and to the literature describing neoplasia in opossums.",
+      "journal": "Animals : an open access journal from MDPI",
+      "pubDate": "2026-11-26",
+      "year": 2026,
+      "doi": "10.3390/ani16233766",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175806/",
+      "firstAuthor": "Susan Knowles",
+      "firstAffiliation": "U.S. Geological Survey, Madison, WI 53711, USA.",
+      "country": "United States",
+      "language": "eng",
+      "termsMatched": [
+        "asbestos",
+        "mesothelioma"
+      ]
+    },
+    {
       "pmid": "43094114",
       "title": "Folate receptor &#x3b1; as a therapeutic target in cancer: molecular mechanisms, receptor-mediated drug delivery, and translational advances.",
       "abstract": "Folate receptor alpha (FR&#x3b1;) is a high-affinity folate-binding glycoprotein that is overexpressed in several epithelial cancers, including ovarian, triple-negative breast, mesothelioma, and non-small cell lung cancers, while exhibiting limited expression in normal tissues. Its selective expression and receptor-mediated endocytosis make FR&#x3b1; an attractive target for precision cancer therapy. This review summarizes the structure, biological functions, and oncogenic role of FR&#x3b1;, highlighting its involvement in tumor progression and signaling pathways. Recent advances in FR&#x3b1;-targeted therapeutics are discussed, including folic acid-functionalized nanoparticles and antibody-drug conjugates (ADCs). Folate-targeted liposomes, polymeric, silica-based, and metallic nanoparticles have demonstrated enhanced tumor targeting, cellular uptake, and anticancer efficacy in preclinical studies. In parallel, FR&#x3b1;-targeted ADCs, particularly the FDA-approved mirvetuximab soravtansine (Elahere), along with emerging candidates such as MORAb-202 and STRO-002, have shown promising clinical outcomes. Despite these advances, challenges including receptor heterogeneity, off-target uptake, and drug resistance remain. Continued optimization of targeting strategies, nanocarrier design, and patient selection is expected to further improve the efficacy and safety of FR&#x3b1;-directed cancer therapies.",
@@ -325,6 +396,23 @@
       "firstAffiliation": "Department of Peritoneal Oncology, Beijing Tsinghua Changgung Hospital, School of Clinical Medicine, Tsinghua Medicine, Tsinghua University, Beijing 102218, China.",
       "country": "China",
       "language": "chi",
+      "termsMatched": [
+        "mesothelioma"
+      ]
+    },
+    {
+      "pmid": "43176123",
+      "title": "Single-Cell Transcriptomics Reveals a LOXL2-Associated Hypoxic Mesenchymal Ecosystem in Malignant Pleural Mesothelioma.",
+      "abstract": "Malignant pleural mesothelioma (MPM) exhibits intratumoral plasticity that is inadequately captured by histological classification. We integrated single-cell RNA-sequencing data from 13 treatment-naive MPMs with The Cancer Genome Atlas mesothelioma (TCGA-MESO) and independent cohorts, using patient-paired transcriptomic analyses, survival-guided feature selection, virtual knockout, and cell-cell communication modeling. Among 86,061 cells, 25,964 malignant cells formed five transcriptional states. M3 occurred in every patient and showed coordinated enrichment of sarcomatoid-associated, epithelial-mesenchymal transition, hypoxia, and glycolysis programs, all of which were higher than in paired non-M3 cells in 10 evaluable patients (Wilcoxon= 0.0059 for each) and consistent across scoring methods and pseudobulk analyses. Exploratory survival analyses in TCGA-MESO prioritized LOXL2 and MSANTD3 as recurrently selected candidates, and an independent GSE29354 cohort provided supportive evidence for an association between higher LOXL2 expression and poorer overall survival. LOXL2 expression was closely associated with M3 activity and aggressive malignant phenotypes. Western blotting showed higher LOXL2 protein levels in the examined MPM cell lines (NCI-H2052 and MSTO-211H) than in the non-malignant immortalized mesothelial cell line MeT-5A. Cell-cell communication analyses predicted TGF-&#x3b2;/ECM-related signaling inputs to LOXL2-detected malignant cells and higher inferred VEGF- and ANGPTL-related signaling toward endothelial subsets, including PLVAP-annotated fetal-like endothelial cells. In parallel, virtual-knockout analysis identified enrichment of hypoxia- and glycolysis-related genes among predicted network perturbations. These computational findings provide testable hypotheses rather than direct evidence of functional signaling or causal regulation. These findings delineate a recurrent LOXL2-associated hypoxic-mesenchymal state coupled to stromal and vascular signaling in MPM and provide a framework for spatial and functional validation.",
+      "journal": "International journal of molecular sciences",
+      "pubDate": "2026-11-25",
+      "year": 2026,
+      "doi": "10.3390/ijms272310685",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43176123/",
+      "firstAuthor": "Yuning Wang",
+      "firstAffiliation": "Clinical Trial Center, National Cancer Center/National Clinical Research Center for Cancer/Cancer Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Beijing 100021, China.",
+      "country": "China",
+      "language": "eng",
       "termsMatched": [
         "mesothelioma"
       ]
