@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-12T16:54:22.667Z",
+    "generatedAt": "2026-12-13T15:59:03.615Z",
     "source": "NCBI E-utilities (PubMed)",
     "terms": [
       "asbestos",
@@ -229,6 +229,58 @@
       ]
     },
     {
+      "pmid": "43179886",
+      "title": "Rare germline variation spectrum and pleural mesothelioma susceptibility: Whole-exome analysis of prediagnostic EPIC samples.",
+      "abstract": "A minority of asbestos-exposed individuals develop pleural mesothelioma (PM), suggesting a role for inherited genetic factors. We performed whole-exome sequencing in 127 EPIC participants who subsequently developed PM and 127 matched controls. Protein-truncating variants (PTVs) were evaluated for PM risk and overall survival. Exome-wide rare-variant aggregation was performed using SKAT-O and Firth logistic regression, and an internal PM polygenic risk score (PRS) was integrated with PTV status and asbestos exposure. Pathogenic/Likely Pathogenic (P/LP) variants were reported in 24% of cases and 6% of controls (odds ratio [OR], 4.6; 95% confidence interval [CI], 1.9-12.1). PTV status was associated with PM (OR, 3.5; 95% CI, 1.3-11.2) and lower mortality after adjustment for age and sex (hazard ratio, 0.54; 95% CI, 0.32-0.92); these estimates are exploratory. Among participants with no/low asbestos exposure, the PTV association estimate was OR 5.75 (95% CI, 1.09-58.2). PTV carriers among PM cases had lower PRS values (p&#x202f;=&#x202f;0.04). Exome-wide gene-based analyses yielded nominal candidate associations, including SUCLA2, TCF7L2, COL28A1, and UNC13D but no gene remained significant after false discovery rate. The small sample size and lack of an independent PM replication cohort preclude firm conclusions regarding individual susceptibility loci; these findings should therefore be considered exploratory. Rare germline variation may contribute to PM susceptibility and warrants further investigation in larger, independent cohorts, alongside polygenic background and asbestos exposure.",
+      "journal": "Cancer genetics",
+      "pubDate": "2026-12-03",
+      "year": 2026,
+      "doi": "10.1016/j.cancergen.2026.12.006",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179886/",
+      "firstAuthor": "Elton Jalis Herman",
+      "firstAffiliation": "Department of Medical Sciences, University of Turin, Via Santena 19, 10126, Turin, Italy.",
+      "country": "Italy",
+      "language": "eng",
+      "termsMatched": [
+        "asbestos",
+        "mesothelioma"
+      ]
+    },
+    {
+      "pmid": "42969395",
+      "title": "Prognostic Factors After Multimodality Treatment for Pleural Mesothelioma.",
+      "abstract": "To investigate prognostic factors associated with overall survival (OS) in patients with pleural mesothelioma (PM) undergoing curative-intent surgery as part of multimodality treatment (MMT). This retrospective 2-centre cohort included 255 patients treated between 2006 and 2019. Overall survival was measured from the date of histological diagnosis and analysed using Cox proportional hazards regression as the primary analysis. A secondary logistic regression analysis evaluated 5-year survival among patients with ascertainable 5-year vital status. A sensitivity Cox analysis used the date of surgery as the time origin. Among 255 patients, 77 (30.2%) survived &#x2265;5 years after diagnosis. All 255 patients and 192 deaths were included in the primary Cox analysis. Age &#x2265;70 years (HR 1.49; 95% CI, 1.04-2.14; P = .029), non-epithelioid histology (HR 2.22; 95% CI, 1.33-3.72; P = .002), preoperative T2-4 disease according to the ninth edition tumor-node-metastasis (TNM) classification (HR 2.47; 95% CI, 1.78-3.43; P < .001), severe postoperative complications (HR 2.62; 95% CI, 1.85-3.70; P < .001), and blood loss >1465 mL (HR 1.39; 95% CI, 1.03-1.87; P = .030) were independently associated with poorer OS. Fifteen patients alive at last contact but censored before 5 years were excluded from the secondary 5-year analysis, leaving 240 patients (77 surviving &#x2265;5 years and 163 dying before 5 years). Results were materially unchanged when OS was measured from surgery. Advanced age, non-epithelioid histology, higher preoperative T category according to the ninth edition TNM classification, severe postoperative complications, and greater intraoperative blood loss were independently associated with poorer OS in this highly selected surgically treated cohort.",
+      "journal": "Interdisciplinary cardiovascular and thoracic surgery",
+      "pubDate": "2026-12-02",
+      "year": 2026,
+      "doi": "10.1093/icvts/ivag296",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42969395/",
+      "firstAuthor": "Masaki Hashimoto",
+      "firstAffiliation": "Department of Thoracic Surgery, Hyogo Medical University, Nishinomiya, Hyogo 663-8501, Japan.",
+      "country": "Japan",
+      "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
+      ]
+    },
+    {
+      "pmid": "43178318",
+      "title": "Mesothelin-Targeted Molecular Imaging in Metastatic Solid Tumors: Current Evidence, Lesion Heterogeneity, and Clinical Implications.",
+      "abstract": "Mesothelin (MSLN), a glycosylphosphatidylinositol-anchored tumor-associated antigen, is expressed at low levels in normal mesothelial cells yet is frequently overexpressed in aggressive solid tumors, among them malignant pleural mesothelioma, pancreatic ductal adenocarcinoma, high-grade serous ovarian cancer, lung adenocarcinoma, gastric cancer, and colorectal cancer. As a membrane-bound molecule reachable by circulating probes, MSLN has drawn increasing attention as a substrate for molecular imaging and for imaging-guided therapeutic strategies. In this review, we critically appraise the available evidence on MSLN-targeted molecular imaging in metastatic solid tumors, paying particular attention to lesion-level heterogeneity in MSLN expression, concordance between primary tumors and metastatic deposits, and the clinical implications of imaging-based patient selection. The topics covered include the physiological and pathological expression landscape of MSLN; human imaging studies employing radiolabeled antibodies and antibody fragments (for instance, 111In-amatuximab SPECT/CT and 89Zr-MMOT0530A immunoPET); the complementary value of mesothelin-targeted imaging, 18F-FDG PET, and FAPI PET; the development of novel imaging ligands; and the integration of molecular imaging with downstream radionuclide therapy, including dosimetry, toxicity, and remaining evidence gaps. Although preclinical findings are encouraging, clinical efficacy of MSLN-targeted radiopharmaceutical therapy has so far been limited, and rigorous imaging-based stratification will be needed before this approach can enter routine practice.",
+      "journal": "Dose-response : a publication of International Hormesis Society",
+      "pubDate": "2026-12-02",
+      "year": 2026,
+      "doi": "10.1177/15593258261512549",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178318/",
+      "firstAuthor": "Hao Wang",
+      "firstAffiliation": "Graduate School of the First Clinical Medical School of Gansu University of Chinese Medicine, Lanzhou, PR. China.",
+      "country": "China",
+      "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
+      ]
+    },
+    {
       "pmid": "42760438",
       "title": "ASO Visual Abstract: Prognostic Factors in Peritoneal Mesothelioma Patients Undergoing Cytoreductive Surgery and Hyperthermic Intraperitoneal Chemotherapy: A Systematic Review and Meta-Analysis.",
       "abstract": "",
@@ -294,6 +346,23 @@
       "language": "eng",
       "termsMatched": [
         "asbestos"
+      ]
+    },
+    {
+      "pmid": "43178744",
+      "title": "Left atrial invasion from pulmonary metastasis from follicular thyroid carcinoma: a case report.",
+      "abstract": "Cardiac metastases are an uncommon manifestation of malignancy and are most frequently associated with lung cancer, melanoma, and mesothelioma. Thyroid carcinoma rarely metastasizes to the heart, and direct intracardiac extension via the pulmonary venous system is an exceptionally uncommon pathway. A 55-year-old man with a remote history of treated follicular thyroid carcinoma presented with lethargy and unintentional weight loss. Positron emission tomography revealed a right lower lobe pulmonary mass with direct extension into the right inferior pulmonary vein (RIPV) and the left atrium (LA). Multimodality imaging with transthoracic and transoesophageal echocardiography and cardiac magnetic resonance imaging confirmed a well-defined, vascular LA mass contiguous with the RIPV lesion. Histopathological evaluation of the RIPV lesion demonstrated metastatic thyroid carcinoma. The disease was iodine-refractory. Given the absence of haemodynamic compromise and patient preference, management was non-surgical, and the patient underwent external beam radiotherapy. The patient declined interval follow-up imaging but at 16 months, there was a reduction in pulmonary tumour burden with no cardiac tumour evident within the limitations of CT imaging and at 36 months, there remains a sustained biochemical response. This case highlights a rare presentation of metastatic follicular thyroid carcinoma with LA involvement via direct pulmonary venous extension. It underscores the importance of considering metastatic disease in the differential diagnosis of cardiac masses, particularly in patients with prior malignancy. Multimodality imaging is essential for accurate characterization and guiding management. In selected patients, non-surgical approaches such as radiotherapy may achieve meaningful disease control.",
+      "journal": "European heart journal. Case reports",
+      "pubDate": "2026-12-01",
+      "year": 2026,
+      "doi": "10.1093/ehjcr/ytag836",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178744/",
+      "firstAuthor": "Laurence Fang",
+      "firstAffiliation": "School of Medicine, Faculty of Health, Medicine and Behavioural Sciences, The University of Queensland, 288 Herston Road, Herston, QLD 4006, Australia.",
+      "country": "Australia",
+      "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
       ]
     },
     {
@@ -1240,23 +1309,6 @@
       "language": "eng",
       "termsMatched": [
         "asbestos"
-      ]
-    },
-    {
-      "pmid": "42969395",
-      "title": "Prognostic factors after multimodality treatment for pleural mesothelioma.",
-      "abstract": "To investigate prognostic factors associated with overall survival (OS) in patients with pleural mesothelioma (PM) undergoing curative-intent surgery as part of multimodality treatment (MMT). This retrospective two-centre cohort included 255 patients treated between 2006 and 2019. OS was measured from the date of histological diagnosis and analyzed using Cox proportional hazards regression as the primary analysis. A secondary logistic regression analysis evaluated 5-year survival among patients with ascertainable 5-year vital status. A sensitivity Cox analysis used the date of surgery as the time origin. Among 255 patients, 77 (30.2%) survived &#x2265;5 years after diagnosis. All 255 patients and 192 deaths were included in the primary Cox analysis. Age &#x2265;70 years (HR 1.49, 95% CI 1.04-2.14; P=.029), non-epithelioid histology (HR 2.22, 95% CI 1.33-3.72; P=.002), preoperative T2-4 disease according to the 9th edition TNM classification (HR 2.47, 95% CI 1.78-3.43; P<.001), severe postoperative complications (HR 2.62, 95% CI 1.85-3.70; P<.001), and blood loss >1465&#x2009;mL (HR 1.39, 95% CI 1.03-1.87; P=.030) were independently associated with poorer OS. Fifteen patients alive at last contact but censored before 5 years were excluded from the secondary 5-year analysis, leaving 240 patients (77 surviving &#x2265;5 years and 163 dying before 5 years). Results were materially unchanged when OS was measured from surgery. Advanced age, non-epithelioid histology, higher preoperative T category according to the 9th edition TNM classification, severe postoperative complications, and greater intraoperative blood loss were independently associated with poorer OS in this highly selected surgically treated cohort.",
-      "journal": "Interdisciplinary cardiovascular and thoracic surgery",
-      "pubDate": "2026-11-02",
-      "year": 2026,
-      "doi": "10.1093/icvts/ivag296",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42969395/",
-      "firstAuthor": "Masaki Hashimoto",
-      "firstAffiliation": "Department of Thoracic Surgery, Hyogo Medical University, Nishinomiya, Japan.",
-      "country": "Japan",
-      "language": "eng",
-      "termsMatched": [
-        "mesothelioma"
       ]
     },
     {
