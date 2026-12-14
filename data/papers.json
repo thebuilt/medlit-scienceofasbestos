@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-13T15:59:03.615Z",
+    "generatedAt": "2026-12-14T17:25:51.233Z",
     "source": "NCBI E-utilities (PubMed)",
     "terms": [
       "asbestos",
@@ -19,6 +19,25 @@
     "notes": "Keyword matching includes multilingual aliases. Expand TERM_GROUPS in scripts/update_pubmed_data.mjs to add more translations."
   },
   "papers": [
+    {
+      "pmid": "43182728",
+      "title": "Potentially Overlooked Occupational Exposure to Asbestos During Stone-Crushing Operations: A Case Report.",
+      "abstract": "Asbestos-related pleural and parenchymal lung diseases may result from occupational or environmental exposures. Naturally occurring asbestos/asbestiform minerals may also occur in small veins or fracture zones outside commercially recognized deposits, making stone crushing and aggregate production potentially overlooked sources of occupational fiber exposure. An 80-year-old man with long-term employment at stone-crushing and aggregate-production sites presented with dyspnea, cough, and sputum production. Spirometry revealed a restrictive pattern. Chest radiography showed small opacities with pleural abnormalities, while HRCT demonstrated bilateral calcified pleural plaques, pleural thickening, and subpleural interstitial changes. The pleural findings were consistent with asbestos-related pleural disease. In contrast, the parenchymal abnormalities were interpreted as occupational pneumoconiosis, in which contributions from silica and other mineral dusts could not be excluded. No clear history of environmental or industrial asbestos exposure was noted. Between 1987 and 1998, the patient worked at dusty stone-crushing and aggregate production sites, including Kur&#x15f;unlu in &#xc7;ank&#x131;r&#x131; Province, T&#xfc;rkiye. Regional reports describe chrysotile/tremolite occurrences and an ophiolitic-serpentinized geological setting. This case suggests that stone crushing in geologically susceptible areas should be considered a potential source of occupational exposure to naturally occurring asbestos/asbestiform fibers.",
+      "journal": "La Medicina del lavoro",
+      "pubDate": "2026-12-14",
+      "year": 2026,
+      "doi": "10.23749/mdl.2026.19604",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182728/",
+      "firstAuthor": "Yakup &#xc7;elik",
+      "firstAffiliation": "Department of Occupational Medicine, University of Health Sciences, Ankara Atat&#xfc;rk Sanatoryum Training and Research Hospital, Ankara, T&#xfc;rkiye.",
+      "country": "",
+      "language": "eng",
+      "termsMatched": [
+        "asbestos",
+        "chrysotile",
+        "tremolite"
+      ]
+    },
     {
       "pmid": "43172534",
       "title": "Breathing someone else's war: armed conflict as a transboundary cardiovascular exposure.",
