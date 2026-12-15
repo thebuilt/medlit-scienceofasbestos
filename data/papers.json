@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-14T17:25:51.233Z",
+    "generatedAt": "2026-12-15T21:41:16.382Z",
     "source": "NCBI E-utilities (PubMed)",
     "terms": [
       "asbestos",
@@ -36,6 +36,24 @@
         "asbestos",
         "chrysotile",
         "tremolite"
+      ]
+    },
+    {
+      "pmid": "43186647",
+      "title": "Evaluation of exposure associated with historical use of asbestos-containing gloves and tong covers of the 1940s-1970s era.",
+      "abstract": "Asbestos-containing gloves were commonly used in various industries involving high-temperature operations until their phase-out in the late 1970s. This study evaluated potential exposure to chrysotile asbestos associated with the use of historical asbestos-containing gloves and asbestos-containing tong covers during representative occupational tasks. Three glove-use simulations and one tong-use simulation were conducted to represent laboratory work, handling hot materials, and welding activities. Airborne fiber concentrations were measured using personal and area air sampling. Samples were analyzed using Phase Contrast Microscopy (PCM) following NIOSH Method 7400, and selected samples were further analyzed using Transmission Electron Microscopy (TEM) following NIOSH Method 7402to determine chrysotile-specific Phase Contrast Microscopy Equivalent (PCME) concentrations. Simulations were conducted within a laboratory isolation chamber measuring 16&#x2009;ft &#xd7; 16&#x2009;ft &#xd7; 8&#x2009;ft operating at approximately 3.5 air changes per hour (ACH), representing a conservative near-field exposure environment. Task-specific airborne chrysotile concentrations were used to estimate 8-hr time-weighted average (TWA) concentrations based on representative work activity assumptions. For welding, hot material transfer, and laboratory work, the average 8&#x2009;hr TWA concentrations for personal samples were 0.018 f/cc, 0.014 f/cc, and 0.005 f/cc, respectively. The 8&#x2009;hr TWA concentration associated with the use of asbestos-containing tong covers was 0.0001 f/cc. All 8-hr TWA concentrations associated with glove and tong use were well below the current Occupational Safety and Health Administration (OSHA) permissible exposure limit (PEL) of 0.1 f/cc and below the historical OSHA exposure limit applicable during much of the period when asbestos-containing gloves were commonly used.",
+      "journal": "Journal of occupational and environmental hygiene",
+      "pubDate": "2026-12-14",
+      "year": 2026,
+      "doi": "10.1080/15459624.2026.2749867",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186647/",
+      "firstAuthor": "Blake Deckard",
+      "firstAffiliation": "TRC Companies, Jackson, Wyoming.",
+      "country": "",
+      "language": "eng",
+      "termsMatched": [
+        "asbestos",
+        "chrysotile"
       ]
     },
     {
