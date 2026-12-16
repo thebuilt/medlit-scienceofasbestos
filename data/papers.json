@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-15T21:41:16.382Z",
+    "generatedAt": "2026-12-16T13:28:32.297Z",
     "source": "NCBI E-utilities (PubMed)",
     "terms": [
       "asbestos",
@@ -19,6 +19,57 @@
     "notes": "Keyword matching includes multilingual aliases. Expand TERM_GROUPS in scripts/update_pubmed_data.mjs to add more translations."
   },
   "papers": [
+    {
+      "pmid": "43045489",
+      "title": "Cell-block rapid multiplex molecular pathology with noncontact antibody mixing for malignant pleural mesothelioma.",
+      "abstract": "Comprehensive pathological diagnosis, including molecular profiling and histologic typing, is essential for determining the optimal treatment strategy for malignant pleural mesothelioma (MPM). However, conventional immunohistochemistry (IHC) and fluorescence in situ hybridisation (FISH), which are required to distinguish MPM histological subtypes and evaluate molecular status, are time consuming. This study aimed to evaluate the clinical reliability of novel rapid-IHC and rapid-FISH techniques for cell block-based rapid diagnosis of MPM. Sixteen patients with MPM were enrolled in a multicentre observational study. At three institutions, MPM samples were collected using thoracentesis to support surgical and treatment decision-making. Using a new device, we applied a high-voltage/low frequency, non-contact alternating current electric field to tissue and cell block specimens, which mixed the antibody/ISH probe within microdroplets as the voltage was switched on and off (AC mixing). Rapid-IHC provided tumour molecular profiles confirming histological subtype and tumour origin within an hour. With tissue and cell block specimens, rapid-IHC showed high concordance with conventional IHC for D2-40, CK5/6, TTF-1 and BAP1, whereas concordance was lower for WT1 and MTAP. Rapid-FISH showed 90% concordance with conventional methods for tissue specimens and 100% concordance for cell block specimens. Overall diagnostic agreement between the conventional and rapid methods was high, with interobserver agreement for rapid-IHC/FISH being broadly comparable to that of conventional assays. The rapid-IHC/FISH enabled accurate diagnosis of MPM within 2&#x2009;hours. These novel methods appear to be a promising clinical tool for guiding treatment strategies in patients with MPM. UMIN000054899.",
+      "journal": "Journal of clinical pathology",
+      "pubDate": "2026-12-15",
+      "year": 2026,
+      "doi": "10.1136/jcp-2026-210930",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43045489/",
+      "firstAuthor": "Hidenobu Iwai",
+      "firstAffiliation": "Akita University Graduate School of Medicine School of Medicine Department of Thoracic Surgery, Akita, Japan.",
+      "country": "Japan",
+      "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
+      ]
+    },
+    {
+      "pmid": "43193131",
+      "title": "for the practising pathologist: a primer.",
+      "abstract": "Methylthioadenosine phosphorylase (MTAP) catalyses the phosphorolysis of 5'-methylthioadenosine (MTA), a by-product of polyamine synthesis, supporting the methionine and adenine salvage pathways. The gene lies approximately 100 kb telomeric toon chromosome 9p21 and is co-deleted in most tumours carryinghomozygous deletion. For the diagnostic histopathologist, this permits an immunostain to substitute for fluorescence in situ hybridisation: loss of cytoplasmic MTAP expression is an accurate and reproducible surrogate forhomozygous deletion in pleural mesothelioma and is employed with BAP1 to distinguish mesothelioma from reactive mesothelial proliferation. Accurate interpretation requires attention to internal control adequacy, the significance of faint staining, lymphohistiocytic infiltrate, antibody clone and the lineages in which protein loss occurs without deletion. We reviewbiology, including why deletion is druggable: accumulated MTA partially inhibits PRMT5, sensitising tumour cells to further PRMT5 suppression. We also address indications, scoring, sources of error and reporting.",
+      "journal": "Journal of clinical pathology",
+      "pubDate": "2026-12-15",
+      "year": 2026,
+      "doi": "10.1136/jcp-2026-211103",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193131/",
+      "firstAuthor": "Osman Yilmaz",
+      "firstAffiliation": "Pathology, Beth Israel Deaconess Medical Center, Boston, Massachusetts, USA.",
+      "country": "Israel",
+      "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
+      ]
+    },
+    {
+      "pmid": "43192628",
+      "title": "A rare case of primary intrahepatic malignant mesothelioma, biphasic subtype, with mixed epithelioid and sarcomatoid morphology.",
+      "abstract": "Primary intrahepatic malignant mesothelioma (PIMM) is an extremely rare neoplasm, probably arising from the mesothelial cells lining the Glisson capsule. We report the case of a 73-year-old man with an intrahepatic lesion suspicious for cholangiocarcinoma, for which a percutaneous incisional biopsy failed to establish a definitive diagnosis. Surgical resection revealed a biphasic tumour comprising epithelioid and sarcomatoid components, with positive immunohistochemical staining for calretinin, CK5/6, D2-40 and vimentin, together with loss of nuclear BAP1 expression. Molecular analysis by NGS demonstrated a translocation involving the BAP1 and ERP29 genes, along with a 9p21.3 deletion affecting CDKN2A, CDKN2B and MTAP. These findings were consistent with biphasic PIMM. This case highlights the importance of comprehensive immunohistochemical and molecular assessment in the diagnosis of rare hepatic tumours, as distinct entities may share immunophenotypic markers and molecular alterations.",
+      "journal": "Revista espanola de patologia : publicacion oficial de la Sociedad Espanola de Anatomia Patologica y de la Sociedad Espanola de Citologia",
+      "pubDate": "2026-12-15",
+      "year": 2026,
+      "doi": "10.1016/j.patol.2026.100911",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192628/",
+      "firstAuthor": "Soledad Blasco Mu&#xf1;oz",
+      "firstAffiliation": "Servicio de Anatom&#xed;a Patol&#xf3;gica, Complejo Hospitalario Universitario Santa Luc&#xed;a-Santa Mar&#xed;a del Rosell, Cartagena, Murcia, Spain. Electronic address: soledadblasco88@gmail.com.",
+      "country": "Spain",
+      "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
+      ]
+    },
     {
       "pmid": "43182728",
       "title": "Potentially Overlooked Occupational Exposure to Asbestos During Stone-Crushing Operations: A Case Report.",
@@ -794,23 +845,6 @@
       "firstAuthor": "Dan Jin",
       "firstAffiliation": "Department of Gastroenterology, Wuzhong People's Hospital, Wuzhong, Ningxia, China.",
       "country": "China",
-      "language": "eng",
-      "termsMatched": [
-        "mesothelioma"
-      ]
-    },
-    {
-      "pmid": "43045489",
-      "title": "Cell-block rapid multiplex molecular pathology with noncontact antibody mixing for malignant pleural mesothelioma.",
-      "abstract": "",
-      "journal": "Journal of clinical pathology",
-      "pubDate": "2026-11-17",
-      "year": 2026,
-      "doi": "10.1136/jcp-2026-210930",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43045489/",
-      "firstAuthor": "Hidenobu Iwai",
-      "firstAffiliation": "Akita University Graduate School of Medicine School of Medicine Department of Thoracic Surgery, Akita, Japan.",
-      "country": "Japan",
       "language": "eng",
       "termsMatched": [
         "mesothelioma"
