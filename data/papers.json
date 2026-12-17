@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-16T13:28:32.297Z",
+    "generatedAt": "2026-12-17T08:27:24.345Z",
     "source": "NCBI E-utilities (PubMed)",
     "terms": [
       "asbestos",
@@ -19,6 +19,24 @@
     "notes": "Keyword matching includes multilingual aliases. Expand TERM_GROUPS in scripts/update_pubmed_data.mjs to add more translations."
   },
   "papers": [
+    {
+      "pmid": "43199244",
+      "title": "Mesothelioma in England: a national registry-based analysis of incidence, treatment and outcomes over two decades.",
+      "abstract": "Mesothelioma is an aggressive cancer associated with past asbestos exposure. We analysed aggregated National Health Service (NHS) England data on mesothelioma incidence, treatment patterns and net survival estimates. Between 2001 and 2023, 50&#x2009;314 mesothelioma registrations were recorded. Age-gender-standardised incidence peaked between 2009 and 2012&#x2009;and decreased to 4.0 per 100&#x2009;000 in 2023. Incidence did not decrease in older age groups or women. From 2013 to 2022, 51.6% had no recorded NHS anticancer treatment. 1-year (48.4% (95% CI 47.0% to 49.8%)) and 2-year net survival (26.9% (95% CI 25.7% to 28.2%)) showed evidence of improvement, but 5-year survival remained approximately 7%. Geographic and socioeconomic inequalities were observed in treatment access and survival outcomes.",
+      "journal": "Thorax",
+      "pubDate": "2026-12-16",
+      "year": 2026,
+      "doi": "10.1136/thorax-2026-225963",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199244/",
+      "firstAuthor": "Maurice Dungey",
+      "firstAffiliation": "NIHR Biomedical Research Centre and Experimental Cancer Medicine Centre, Division of Cancer Sciences, School of Medical Sciences, University of Leicester, Leicester, UK md527@leicester.ac.uk.",
+      "country": "United Kingdom",
+      "language": "eng",
+      "termsMatched": [
+        "asbestos",
+        "mesothelioma"
+      ]
+    },
     {
       "pmid": "43045489",
       "title": "Cell-block rapid multiplex molecular pathology with noncontact antibody mixing for malignant pleural mesothelioma.",
