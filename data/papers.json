@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T08:16:18.011Z",
+    "generatedAt": "2026-12-19T07:55:21.426Z",
     "source": "NCBI E-utilities (PubMed)",
     "terms": [
       "asbestos",
@@ -83,6 +83,23 @@
       "firstAuthor": "Soledad Blasco Mu&#xf1;oz",
       "firstAffiliation": "Servicio de Anatom&#xed;a Patol&#xf3;gica, Complejo Hospitalario Universitario Santa Luc&#xed;a-Santa Mar&#xed;a del Rosell, Cartagena, Murcia, Spain. Electronic address: soledadblasco88@gmail.com.",
       "country": "Spain",
+      "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
+      ]
+    },
+    {
+      "pmid": "43208707",
+      "title": "Utilization of Pembrolizumab Within and Across Tumor Types in Medicare Fee-for-Service Beneficiaries: A National Claims-Based Analysis.",
+      "abstract": "Despite widespread use, real-world data on pembrolizumab utilization across tumor types for which it has US Food and Drug Administration (FDA)-approved indications remains limited. We sought to generate a national assessment of pembrolizumab utilization among Medicare Fee-for-Service (FFS) beneficiaries, overall and among 19 tumor types for which pembrolizumab has FDA-approved tumor-specific indications, as of mid-July 2026, and to explore claims-based observed prevalence of these tumor types among beneficiaries. A retrospective cohort design was employed using the 100% sample of Medicare Parts A and B claims and enrollment data for calendar years (CYs) 2023 and 2024. In CY 2024, breast cancer had the highest prevalence among tumor types with tumor-specific FDA-approved indications for pembrolizumab (2.09% of beneficiaries, 607&#x2009;263), followed by cutaneous squamous cell carcinoma (1.38%, 400&#x2009;936) and lung cancer (0.96%, 279&#x2009;836). Primary mediastinal large B-cell lymphoma had the lowest prevalence (0.002% of beneficiaries, 612), followed by mesothelioma (0.01%, 3528) and Merkel cell carcinoma (0.02%, 6319). Over 79&#x2009;000 Medicare FFS beneficiaries had at least 1 claim with a Healthcare Common Procedure Coding System code for pembrolizumab in CY 2024, totaling 471&#x2009;728 claims. Most claims (92.08%) occurred in tumor types for which pembrolizumab has tumor-specific FDA-approved indications. Utilization predominantly occurred in lung cancer (32.62% of claims; 31.37% of users), followed by urothelial (9.24%; 9.61%), renal (8.91%; 8.13%), endometrial (8.37%; 7.64%), melanoma (7.45%; 7.40%) and breast (7.07%; 7.48%). Utilization in tumor types for which pembrolizumab does not have tumor-specific FDA-approved indications was 5.72% of claims (6.57% of users). The remaining 2.20% of claims (2.75% of users) had unknown or unspecified tumor types. CY 2023 findings were similar. Pembrolizumab utilization was concentrated in tumor types with tumor-specific FDA-approved indications, with lung cancer utilization accounting for the largest share across CYs. Use across other tumor types varied, reflecting the breadth of cancers in which pembrolizumab is used. Pembrolizumab is used across diverse tumor types in the real-world Medicare FFS population, primarily within cancers with tumor-specific FDA-approved indications, accounting for over 90% of claims in CYs 2024 and 2023. Utilization occurs in both highly prevalent and rarer cancers.",
+      "journal": "Journal of health economics and outcomes research",
+      "pubDate": "2026-12-15",
+      "year": 2026,
+      "doi": "10.36469/001c.175452",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43208707/",
+      "firstAuthor": "Sabine Oskar",
+      "firstAffiliation": "Value & Implementation Outcomes Research, Oncology Merck & Co., Inc., Rahway, New Jersey, United States of America.",
+      "country": "United States",
       "language": "eng",
       "termsMatched": [
         "mesothelioma"
@@ -611,15 +628,15 @@
     },
     {
       "pmid": "43072553",
-      "title": "Multi-Omics Profiling Reveals NF2 Loss-Driven Glycosphingolipid Remodeling in Mesothelial Cells.",
-      "abstract": "Neurofibromin 2 (NF2) loss is common in malignant mesothelioma and is associated with the activation of Yes-associated protein/transcriptional co-activator with PDZ-binding motif (YAP/TAZ)-dependent transcription. However, its effects on cellular lipid metabolism remain unclear. In this study, we integrated non-targeted lipidomics with transcriptomic and proteomic analyses of MeT-5A mesothelial cells to characterize NF2 deficiency-induced lipid metabolic remodeling. NF2 loss was associated with significant accumulation of glycosylated ceramides, particularly hexosylceramides, accompanied by increased UDP-glucose ceramide glucosyltransferase (UGCG) expression. Analysis of public transcriptomic datasets revealed that UGCG expression was positively associated with YAP/TAZ-TEA domain transcription factor activity in mesothelial and mesothelioma cells and was associated with poorer clinical outcomes in patients with mesothelioma. Pharmacological inhibition of UGCG using miglustat reduced hexosylceramide levels and was accompanied by increased sphingomyelin (SM) levels. Although inhibiting either ceramide glycosylation or SM synthesis alone had limited effects on cell growth, their combined inhibition using miglustat and malabaricone C markedly suppressed cell growth in both parental and NF2-deficient MeT-5A cells. Together, these findings identify NF2 loss-associated glycosphingolipid remodeling as a previously unrecognized metabolic feature of mesothelial cells.",
+      "title": "Multi-omics profiling reveals NF2 loss-driven glycosphingolipid remodeling in mesothelial cells.",
+      "abstract": "Neurofibromin 2 (NF2) loss is common in malignant mesothelioma and is associated with the activation of Yes-associated protein/transcriptional coactivator with PDZ-binding motif (YAP/TAZ)-dependent transcription. However, its effects on cellular lipid metabolism remain unclear. In this study, we integrated nontargeted lipidomics with transcriptomic and proteomic analyses of MeT-5A mesothelial cells to characterize NF2 deficiency-induced lipid metabolic remodeling. NF2 loss was associated with significant accumulation of glycosylated ceramides, particularly hexosylceramides, accompanied by increased UDP-glucose ceramide glucosyltransferase (UGCG) expression. Analysis of public transcriptomic datasets revealed that UGCG expression was positively associated with YAP/TAZ-TEA domain transcription factor activity in mesothelial and mesothelioma cells and was associated with poorer clinical outcomes in patients with mesothelioma. Pharmacological inhibition of UGCG using miglustat reduced hexosylceramide levels and was accompanied by increased sphingomyelin levels. Although inhibiting either ceramide glycosylation or sphingomyelin synthesis alone had limited effects on cell growth, their combined inhibition using miglustat and malabaricone C markedly suppressed cell growth in both parental and NF2-deficient MeT-5A cells. Together, these findings identify NF2 loss-associated glycosphingolipid remodeling as a previously unrecognized metabolic feature of mesothelial cells.",
       "journal": "Journal of lipid research",
       "pubDate": "2026-11-23",
       "year": 2026,
       "doi": "10.1016/j.jlr.2026.101211",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43072553/",
       "firstAuthor": "Tatsuhiro Sato",
-      "firstAffiliation": "Division of Cancer Biology, Aichi Cancer Center Research Institute, 1-1 Kanokoden, Chikusa-ku, Nagoya, Aichi, Japan.",
+      "firstAffiliation": "Division of Cancer Biology, Aichi Cancer Center Research Institute, Nagoya, Aichi, Japan.",
       "country": "Japan",
       "language": "eng",
       "termsMatched": [
