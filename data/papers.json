@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-20T08:10:40.758Z",
+    "generatedAt": "2026-12-21T08:55:07.746Z",
     "source": "NCBI E-utilities (PubMed)",
     "terms": [
       "asbestos",
@@ -19,6 +19,23 @@
     "notes": "Keyword matching includes multilingual aliases. Expand TERM_GROUPS in scripts/update_pubmed_data.mjs to add more translations."
   },
   "papers": [
+    {
+      "pmid": "43217354",
+      "title": "Retroperitoneal Epithelioid Mesothelioma With Adenomatoid Features: A Case Report and Literature Review.",
+      "abstract": "Mesothelial neoplasms with adenomatoid features arising in the retroperitoneum are exceptionally rare and present substantial diagnostic challenges because of their nonspecific clinical presentation, variable imaging characteristics, and overlap with other benign and malignant mesothelial lesions. We report the case of a 38-year-old woman who presented with a large right retroperitoneal mass. Initial percutaneous biopsy suggested angiosarcoma. The patient underwent complete en bloc resection with partial right diaphragmatic resection, partial hepatectomy (segments VI/VII), right adrenalectomy, and partial omentectomy, achieving negative surgical margins. Following a multidisciplinary pathologic review incorporating immunohistochemistry and molecular evaluation, the tumor was diagnosed as epithelioid mesothelioma with adenomatoid features. Fluorescence in situ hybridization (FISH) for NR4A3 was negative, arguing against the recently described NR4A3 fusion-associated peritoneal mesothelial neoplasm of uncertain biological potential. After multidisciplinary discussion, surveillance without adjuvant therapy was recommended, and no evidence of recurrence was identified on surveillance imaging at 6 months. This case highlights the diagnostic complexity of mesothelial neoplasms with adenomatoid features and emphasizes the importance of integrating imaging, histopathology, immunohistochemistry, molecular evaluation, and multidisciplinary review to establish an accurate diagnosis. As molecular characterization of rare mesothelial neoplasms continues to evolve, additional reports are needed to refine diagnostic criteria, guide management, and improve understanding of their long-term outcomes.",
+      "journal": "Case reports in surgery",
+      "pubDate": "2026-12-19",
+      "year": 2026,
+      "doi": "10.1155/cris/8620500",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217354/",
+      "firstAuthor": "Marissa C Kuo",
+      "firstAffiliation": "Department of Surgery Vanderbilt University Medical Center 1313 21st Avenue South Nashville 37232 Tennessee USA vanderbilt.edu.",
+      "country": "United States",
+      "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
+      ]
+    },
     {
       "pmid": "43199244",
       "title": "Mesothelioma in England: a national registry-based analysis of incidence, treatment and outcomes over two decades.",
