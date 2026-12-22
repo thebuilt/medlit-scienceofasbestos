@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-21T08:55:07.746Z",
+    "generatedAt": "2026-12-22T08:54:47.288Z",
     "source": "NCBI E-utilities (PubMed)",
     "terms": [
       "asbestos",
@@ -31,6 +31,23 @@
       "firstAuthor": "Marissa C Kuo",
       "firstAffiliation": "Department of Surgery Vanderbilt University Medical Center 1313 21st Avenue South Nashville 37232 Tennessee USA vanderbilt.edu.",
       "country": "United States",
+      "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
+      ]
+    },
+    {
+      "pmid": "43222866",
+      "title": "Harnessing the gut microbiome to improve immunotherapy outcomes in thoracic malignancies: a systematic review and meta-analysis.",
+      "abstract": "Thoracic malignancies remain a leading cause of cancer-related mortality, and durable benefit from immune checkpoint inhibitors (ICIs) is confined to a subset of patients. The gut microbiome may influence antitumour immunity, but clinical evidence in thoracic cancers remains fragmented. We systematically searched Web of Science, MEDLINE, PubMed and ClinicalTrials.gov for studies evaluating microbiome-modifying exposures and therapeutic strategies, including antibiotic exposure, faecal microbiota transplantation (FMT), dietary or nutritional strategies, probiotics or live biotherapeutic products (LBPs) in adults with thoracic malignancies receiving ICIs. Primary outcomes were objective response rate, progression-free survival and overall survival. Twenty-six unique studies met the inclusion criteria: ten evaluated antibiotics, seven FMT, five dietary or nutritional strategies and five probiotics or LBPs, with one study contributing to two categories. Evidence was concentrated in non-small cell lung cancer (NSCLC), with limited data in small-cell lung cancer and no data in mesothelioma. Antibiotics showed the most consistent adverse association. Meta-analysis of five NSCLC cohorts demonstrated poorer overall survival following antibiotic exposure (pooled hazard ratio 1.38, 95% confidence interval 1.14-1.67; I&#x202f;=&#x202f;0%). FMT provided the most advanced prospective evidence, although available studies were small and single-arm. Dietary and probiotic evidence was heterogeneous and largely observational. Ten registered trials, including five FMT, indicate increasing prospective investigation. Current evidence supports careful antibiotic stewardship without withholding clinically indicated treatment and identifies FMT, nutrition and strain-defined microbial therapeutics as promising but unproven strategies. Adequately powered randomised trials integrating metagenomic, metabolomic and immune profiling are required to establish causality and enable personalised microbiome modulation during immunotherapy.",
+      "journal": "Lung cancer (Amsterdam, Netherlands)",
+      "pubDate": "2026-12-18",
+      "year": 2026,
+      "doi": "10.1016/j.lungcan.2026.109735",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222866/",
+      "firstAuthor": "Juneau Middleton",
+      "firstAffiliation": "Asbestos and Dust Disease Research Institute, Sydney, NSW, Australia; Faculty of Medicine and Health, The University of Sydney, Sydney, NSW, Australia.",
+      "country": "Australia",
       "language": "eng",
       "termsMatched": [
         "mesothelioma"
@@ -1414,6 +1431,24 @@
       "country": "United Kingdom",
       "language": "eng",
       "termsMatched": [
+        "mesothelioma"
+      ]
+    },
+    {
+      "pmid": "43219370",
+      "title": "Oncolytic viral therapy for mesothelioma: a powerful weapon to mesothelioma and boost the anti-tumoral immune response.",
+      "abstract": "Mesothelioma, an insidious disease with a belligerent, treatment-resistant tumor of the mesothelium, primarily linked to asbestos exposure, poses significant therapeutic challenges. While traditional treatment approaches have limited effectiveness, new approaches that make use of oncolytic viral therapy (OVT) have shown promise in overcoming the severe challenges this illness presents. This study investigates oncolytic viral treatment as a cutting-edge therapeutic method for mesothelioma, including its principles, mechanisms of antitumor efficacy, tumor selectivity, immune system activation, innovations, and prospects. The concepts involve the targeted reproduction of viruses in tumor cells, leading directly to oncolysis, and the induction of host immune responses against cancerous cells. The use of OVT, particularly for mesothelioma, is thoroughly reviewed, with an emphasis on different viral platforms, including RNA viruses, Newcastle disease virus, Stomatitis virus, Adenovirus, and other developing options. Moreover, the potential for improved therapy outcomes is highlighted by the exploration of synergistic treatment combinations that combine oncolytic viruses with immunomodulators, targeted treatments, and conventional chemotherapeutic drugs. Critical evaluation is given to methods for overcoming the obstacles of OVT, such as developing new delivery systems, optimizing treatment plans, and genetically modifying viruses. Oncolytic virotherapy for mesothelioma has a bright future ahead of it owing to current clinical trials and encouraging research projects aimed at improving treatment approaches and broadening the armamentarium of oncolytic viruses. In conclusion, OVT is a promising therapeutic technique for treating mesothelioma, providing a comprehensive strategy for tumor eradication and immune system stimulation, ultimately transforming the treatment landscape for patients with mesothelioma. Schematic overview of OVT unveiling their underlying molecular mechanisms in tumor cells, and combinatorial approaches involving immunotherapy, chemotherapy, and nanobiomaterials for enhanced anti-tumoral response in mesothelioma treatment.",
+      "journal": "Virusdisease",
+      "pubDate": "2026-11-03",
+      "year": 2026,
+      "doi": "10.1007/s13337-026-00994-6",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219370/",
+      "firstAuthor": "Anwar Parvez",
+      "firstAffiliation": "Department of Pharmacy, Faculty of Health and Life Sciences, Daffodil International University, Dhaka, 1216 Bangladesh.",
+      "country": "Bangladesh",
+      "language": "eng",
+      "termsMatched": [
+        "asbestos",
         "mesothelioma"
       ]
     },
