@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-22T08:54:47.288Z",
+    "generatedAt": "2026-12-23T08:47:30.011Z",
     "source": "NCBI E-utilities (PubMed)",
     "terms": [
       "asbestos",
@@ -19,6 +19,59 @@
     "notes": "Keyword matching includes multilingual aliases. Expand TERM_GROUPS in scripts/update_pubmed_data.mjs to add more translations."
   },
   "papers": [
+    {
+      "pmid": "42901803",
+      "title": "Randomised pilot and feasibility study comparing video-assisted thoracoscopic partial pleurectomy-decortication with indwelling pleural catheter for trapped lung in pleural mesothelioma.",
+      "abstract": "MesoTRAP aimed to provide preliminary data comparing the efficacy of indwelling pleural catheter (IPC) versus video-assisted thoracoscopic pleurectomy-decortication for trapped lung in pleural mesothelioma. Trapped lung prevalence was 11% (110/988). Over 31 months, 17 centres randomised 10 patients versus 38 planned. Thirteen non-randomised patients entered an observational substudy. Nine randomised patients reported daily visual analogue scale scores for pain and dyspnoea, but measurements varied substantially within and between patients, precluding meaningful analysis. Slow recruitment due to poor performance status precluding surgery prohibits a full trial. In the absence of high-level evidence, we conclude that the least invasive approach to trapped lung, namely IPC, should be considered in line with current guidance. Trial registration number NCT03412357.",
+      "journal": "Thorax",
+      "pubDate": "2026-12-22",
+      "year": 2026,
+      "doi": "10.1136/thorax-2026-224731",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42901803/",
+      "firstAuthor": "Robert Campbell Rintoul",
+      "firstAffiliation": "Oncology, University of Cambridge School of Clinical Medicine, Cambridge, UK robert.rintoul@nhs.net.",
+      "country": "United Kingdom",
+      "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
+      ]
+    },
+    {
+      "pmid": "42901775",
+      "title": "When art anticipates disease: asbestos, conceptual painting and mesothelioma.",
+      "abstract": "This article examines the use of asbestos in Italian conceptual painting as a lens through which to explore the relationship between artistic materiality, temporality and disease. Focusing on asbestos-based artworks produced during the 1960s and 1970s-particularly the work of Enzo Cacciola-the paper situates these practices within a broader cultural landscape shaped by industrial modernity, in which hazardous materials were widely normalised across art, architecture and popular culture. Rather than treating art as predictive or prophetic, the article proposes a retrospective interpretive framework grounded in the concept of latency. Drawing a parallel with pleural mesothelioma-an asbestos-related disease characterised by a prolonged interval between exposure and clinical manifestation-it argues that certain artworks may become intelligible only after later biomedical and environmental knowledge has transformed the meaning of their material components. In this sense, asbestos-based artworks can be understood as material archives of latency, embedding the assumptions of their historical moment while acquiring new significance over time. Through an interdisciplinary approach integrating art history, medical humanities and ethical reflection, the article examines how artistic materiality and medical temporality intersect around delayed recognition, invisibility and responsibility. It further considers the ethical implications posed by asbestos-containing artworks for contemporary institutions, particularly in relation to conservation, exposure and public health. By placing art and medicine in structural dialogue, the article contributes to medical humanities scholarship by demonstrating how cultural artefacts may illuminate the long-term consequences of material practices whose harms emerge only retrospectively.",
+      "journal": "Medical humanities",
+      "pubDate": "2026-12-22",
+      "year": 2026,
+      "doi": "10.1136/medhum-2026-013854",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42901775/",
+      "firstAuthor": "Giuseppe Mangiameli",
+      "firstAffiliation": "Division of Thoracic Surgery, IRCCS Humanitas Research Hospital, Rozzano, Italy giuseppe.mangiameli@hunimed.eu.",
+      "country": "Italy",
+      "language": "eng",
+      "termsMatched": [
+        "asbestos",
+        "mesothelioma"
+      ]
+    },
+    {
+      "pmid": "43225053",
+      "title": "Fluoro-edenite-induced malignant pleural mesothelioma: Integrating environmental exposure, pathology, molecular biology, and clinical perspectives.",
+      "abstract": "Fluoro-edenite (FE) is a naturally occurring amphibole-like mineral fiber that has emerged as an important environmental carcinogen and a well-characterized non-asbestos cause of malignant pleural mesothelioma (MPM). The identification of an excess of MPM cases among residents of Biancavilla, Sicily, led to the recognition of chronic environmental exposure to FE fibers released from volcanic materials extracted from the nearby Monte Calvario quarry and widely used in construction. Subsequent epidemiological, mineralogical, experimental, and toxicological studies demonstrated that FE shares relevant physicochemical and pathogenic properties with carcinogenic amphibole asbestos fibers, supporting its classification by the International Agency for Research on Cancer as a Group 1 carcinogen. FE-induced MPM exhibits the same histological spectrum, immunophenotypic profile, biological behavior, and poor prognosis as conventional MPM, with no reliable morphological or immunohistochemical features to distinguish it based solely on tumor examination. Accordingly, diagnosis relies on an integrated approach incorporating histopathology, immunohistochemistry, and selected molecular biomarkers, including BAP1 loss,homozygous deletion, and MTAP deficiency. Although the molecular landscape of FE-induced MPM remains incompletely characterized, available evidence suggests substantial biological similarities with asbestos-related disease and highlights potential therapeutic vulnerabilities, particularly in MTAP-deficient tumors. Current treatment follows the principles established for conventional MPM, including multimodal management, chemotherapy, and immune checkpoint inhibition, while emerging targeted strategies remain under investigation. The Biancavilla experience emphasizes the importance of integrating environmental surveillance, epidemiology, pathology, molecular biology, and clinical research to improve risk assessment, disease prevention, diagnostic accuracy, and therapeutic development for environmentally induced mesothelioma.",
+      "journal": "Histology and histopathology",
+      "pubDate": "2026-12-22",
+      "year": 2026,
+      "doi": "10.14670/HH-25-191",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225053/",
+      "firstAuthor": "Gabriele La Cava",
+      "firstAffiliation": "Department of Medical and Surgical Sciences and Advanced Technologies \"G.F. Ingrassia\", Anatomic Pathology, University of Catania, Catania, Italy.",
+      "country": "Italy",
+      "language": "eng",
+      "termsMatched": [
+        "asbestos",
+        "mesothelioma"
+      ]
+    },
     {
       "pmid": "43217354",
       "title": "Retroperitoneal Epithelioid Mesothelioma With Adenomatoid Features: A Case Report and Literature Review.",
@@ -48,6 +101,23 @@
       "firstAuthor": "Juneau Middleton",
       "firstAffiliation": "Asbestos and Dust Disease Research Institute, Sydney, NSW, Australia; Faculty of Medicine and Health, The University of Sydney, Sydney, NSW, Australia.",
       "country": "Australia",
+      "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
+      ]
+    },
+    {
+      "pmid": "43227607",
+      "title": "Prognostic value of baseline serum CYFRA 21-1 in pleural mesothelioma: an exploratory analysis by histological subtype and first-line regimen.",
+      "abstract": "CYFRA 21-1 has been shown to be of prognostic value in pleural mesothelioma (PM), but its role in relation to histological subtypes and current first-line regimens has not been reported yet. In this retrospective cohort analysis, 174 patients with PM treated with first-line platinum plus pemetrexed or nivolumab plus ipilimumab were evaluated to determine the prognostic and predictive role of baseline CYFRA 21-1. Cutoff values based on upper limit of normal (ULN, 3.5 &#xb5;g/L) and a maximally selected rank statistic (4 &#xb5;g/L) were compared. Median baseline CYFRA 21-1 was 3.2 &#xb5;g/L and was significantly higher in epithelioid than sarcomatoid histology. Higher CYFRA 21-1 was associated with worse survival (HR 1.34 per doubling, 95% CI 1.19-1.51; adjusted for first-line, stratified by subtype). The association was significant in epithelioid (HR 1.42) but not in non-epithelioid subtype (HR 1.18); the interaction was not significant (p&#x202f;=&#x202f;0.069). CYFRA 21-1 did not modify the effect of first-line regimen. Median overall survival was 20.1 vs. 14.7 months for low and high CYFRA 21-1 by ULN, consistent with the rank-statistic cutoff. A three-way interaction with first-line regimen and subtype was borderline when subtype was stratified (p&#x202f;=&#x202f;0.050); interactions within subtypes were not significant. High baseline CYFRA 21-1 is associated with worse survival in PM, evident in epithelioid but not shown in non-epithelioid subtype, and a difference between subtypes could not be established. A subtype-dependent predictive role for first-line regimen was suggested only in exploratory analyses. These findings require independent validation.",
+      "journal": "Cancer treatment and research communications",
+      "pubDate": "2026-12-18",
+      "year": 2026,
+      "doi": "10.1016/j.ctarc.2026.101595",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43227607/",
+      "firstAuthor": "Rajiv Shah",
+      "firstAffiliation": "Department of Thoracic Oncology, Thoraxklinik, Heidelberg University Hospital and National Center for Tumor Diseases (NCT), NCT Heidelberg, a partnership between DKFZ and Heidelberg University Hospital, Germany; Translational Lung Research Center Heidelberg (TLRC-H), Member of the German Center for Lung Research (DZL), Heidelberg, Germany. Electronic address: rajiv.shah@med.uni-heidelberg.de.",
+      "country": "Germany",
       "language": "eng",
       "termsMatched": [
         "mesothelioma"
@@ -1825,41 +1895,6 @@
       "language": "eng",
       "termsMatched": [
         "asbestos"
-      ]
-    },
-    {
-      "pmid": "42901803",
-      "title": "Randomised pilot and feasibility study comparing video-assisted thoracoscopic partial pleurectomy-decortication with indwelling pleural catheter for trapped lung in pleural mesothelioma.",
-      "abstract": "",
-      "journal": "Thorax",
-      "pubDate": "2026-10-20",
-      "year": 2026,
-      "doi": "10.1136/thorax-2026-224731",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42901803/",
-      "firstAuthor": "Robert Campbell Rintoul",
-      "firstAffiliation": "Oncology, University of Cambridge School of Clinical Medicine, Cambridge, UK robert.rintoul@nhs.net.",
-      "country": "United Kingdom",
-      "language": "eng",
-      "termsMatched": [
-        "mesothelioma"
-      ]
-    },
-    {
-      "pmid": "42901775",
-      "title": "When art anticipates disease: asbestos, conceptual painting and mesothelioma.",
-      "abstract": "",
-      "journal": "Medical humanities",
-      "pubDate": "2026-10-20",
-      "year": 2026,
-      "doi": "10.1136/medhum-2026-013854",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42901775/",
-      "firstAuthor": "Giuseppe Mangiameli",
-      "firstAffiliation": "Division of Thoracic Surgery, IRCCS Humanitas Research Hospital, Rozzano, Italy giuseppe.mangiameli@hunimed.eu.",
-      "country": "Italy",
-      "language": "eng",
-      "termsMatched": [
-        "asbestos",
-        "mesothelioma"
       ]
     },
     {
