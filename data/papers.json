@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T08:47:30.011Z",
+    "generatedAt": "2026-12-24T08:52:12.897Z",
     "source": "NCBI E-utilities (PubMed)",
     "terms": [
       "asbestos",
@@ -19,6 +19,23 @@
     "notes": "Keyword matching includes multilingual aliases. Expand TERM_GROUPS in scripts/update_pubmed_data.mjs to add more translations."
   },
   "papers": [
+    {
+      "pmid": "43234258",
+      "title": "A Four-Tier Spatial Immune Classification Integrating Tertiary Lymphoid Structures Reveals Prognostic Heterogeneity in Mesothelioma: A 22-Year Retrospective Analysis from the National Cancer Center, China.",
+      "abstract": "Malignant mesothelioma is an aggressive malignancy with a dismal prognosis and limited therapeutic options. Tertiary lymphoid structures (TLSs) are emerging biomarkers of antitumor immunity and response to immune checkpoint blockade. However, TLSs alone do not capture the clinical heterogeneity among patients. We retrospectively analyzed 97 surgically treated mesothelioma cases, including 76 evaluable by multiplex immunofluorescence (mIF). In the 76-patient mIF cohort, we established a four-tier spatial immune classification by integrating TLS density, CD8T-cell infiltration, and PD-L1 expression, and evaluated its prognostic significance and associated immune phenotypes. Conventional clinicopathological variables and single immune markers provided incomplete prognostic stratification. High TLS density independently predicted favorable overall survival (HR = 0.45, 95% CI: 0.21-0.96, P = 0.039), yet heterogeneity persisted among TLS-high tumors. Among the 76 mIF cases, the four-tier classification revealed prognostic heterogeneity in overall survival (log-rank P = 0.039), whereas the difference in recurrence-free survival did not reach statistical significance (log-rank P = 0.055). Despite substantial immune infiltration, the TLS-high Group II exhibited unfavorable outcomes accompanied by distinct spatial CD8T-cell distribution and enrichment of exhaustion-associated phenotypes, particularly PD-1TOXCD8T cells. We established a TLS-based four-tier spatial immune classification that links immune architecture to clinical outcome in malignant mesothelioma. Our findings highlight the importance of spatial immune organization and exhaustion-associated T-cell phenotypes beyond immune cell abundance alone. This framework provides a basis for further investigation of prognostic heterogeneity. Given the retrospective, single-center design and small subgroup sizes, validation in larger independent cohorts is warranted.",
+      "journal": "Cancer letters",
+      "pubDate": "2026-12-23",
+      "year": 2026,
+      "doi": "10.1016/j.canlet.2026.219058",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234258/",
+      "firstAuthor": "Xiaoya Tang",
+      "firstAffiliation": "Department of Thoracic Surgery, National Cancer Center/National Clinical Research Center for Cancer/Cancer Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Beijing, 100021, China; State Key Laboratory of Molecular Oncology, National Cancer Center/National Clinical Research Center for Cancer/Cancer Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Beijing, 100021, China.",
+      "country": "China",
+      "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
+      ]
+    },
     {
       "pmid": "42901803",
       "title": "Randomised pilot and feasibility study comparing video-assisted thoracoscopic partial pleurectomy-decortication with indwelling pleural catheter for trapped lung in pleural mesothelioma.",
@@ -331,6 +348,58 @@
       "language": "spa",
       "termsMatched": [
         "mesothelioma"
+      ]
+    },
+    {
+      "pmid": "43230424",
+      "title": "Expression of Concern: Comparison of various methodological approaches to model asbestos thresholds for mesothelioma.",
+      "abstract": "",
+      "journal": "Frontiers in public health",
+      "pubDate": "2026-12-08",
+      "year": 2026,
+      "doi": "10.3389/fpubh.2026.2077372",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230424/",
+      "firstAuthor": "Frontiers Editorial Office",
+      "firstAffiliation": "",
+      "country": "",
+      "language": "eng",
+      "termsMatched": [
+        "asbestos",
+        "mesothelioma"
+      ]
+    },
+    {
+      "pmid": "43230132",
+      "title": "Expression of Concern: Associated minerals in chrysotile deposits and their potential health risks.",
+      "abstract": "",
+      "journal": "Frontiers in public health",
+      "pubDate": "2026-12-08",
+      "year": 2026,
+      "doi": "10.3389/fpubh.2026.2077373",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230132/",
+      "firstAuthor": "Frontiers Editorial Office",
+      "firstAffiliation": "",
+      "country": "",
+      "language": "eng",
+      "termsMatched": [
+        "chrysotile"
+      ]
+    },
+    {
+      "pmid": "43229850",
+      "title": "Expression of Concern: Challenges in defining thresholds for health effects: some considerations for asbestos and silica.",
+      "abstract": "[This corrects the article DOI: 10.3389/fepid.2025.1557023.].",
+      "journal": "Frontiers in epidemiology",
+      "pubDate": "2026-12-08",
+      "year": 2026,
+      "doi": "10.3389/fepid.2026.2077465",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229850/",
+      "firstAuthor": "Frontiers Editorial Office",
+      "firstAffiliation": "",
+      "country": "",
+      "language": "eng",
+      "termsMatched": [
+        "asbestos"
       ]
     },
     {
