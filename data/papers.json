@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24T08:52:12.897Z",
+    "generatedAt": "2026-12-25T09:00:33.824Z",
     "source": "NCBI E-utilities (PubMed)",
     "terms": [
       "asbestos",
@@ -19,6 +19,57 @@
     "notes": "Keyword matching includes multilingual aliases. Expand TERM_GROUPS in scripts/update_pubmed_data.mjs to add more translations."
   },
   "papers": [
+    {
+      "pmid": "43240665",
+      "title": "Morphologic and Molecular Features of a Distinct Subset of Melanocytic Neoplasms With SETD2 Inactivation.",
+      "abstract": "Integrating genomics into the classification scheme for melanocytic neoplasms has allowed for the development of a more precise classification system. In this study, we identify a novel subtype of melanocytic neoplasm characterized by specific morphologic features and SETD2 inactivation along with its malignant counterpart. SETD2 is a tumor suppressor gene that maintains transcriptional fidelity and genomic stability. Inactivation of SETD2 is well established in some variants of renal cell carcinoma, mesothelioma, leukemias, and other cancers. Germline mutations result in Luscan Lumish syndrome, an autosomal dominant disorder characterized by macrocephaly and developmental delay. We identified 8 melanocytomas with phenotypic heterogeneity and SETD2 inactivation which we refer to as SETD2 inactivated fusiform melanocytoma (SIFM). The cases were characterized by a subset of well nested ordinary nevus cells with a second population of enlarged spindle and fusiform shaped melanocytes, typically lacking significant melanin pigment and forming large aggregates with poorly organized nesting. Immunohistochemical staining for SETD2 showed loss of nuclear staining in the larger spindle and fusiform shaped cells with preserved nuclear staining in the ordinary nevus cells. We identified 9 SETD2 inactivated melanomas, 7 of which presented as nevoid melanomas. Mutations involving TERT promoter were seen in 7 of the 9 cases. Exploratory unsupervised principal component analysis (PCA) and unsupervised hierarchical clustering of the transcriptomic profiles demonstrated that SIFM had an intermediate position between ordinary control nevi and SETD2 inactivated melanomas. The transcriptome profile of SETD2 inactivated neoplasms demonstrated enrichment of epithelial mesenchymal transition states and contractile associated programs that could provide a molecular correlate for the fusiform and spindle cell phenotype. In summary, we describe a unique subtype of melanocytic neoplasm with SETD2 inactivation as well as its malignant counterpart, demonstrating that these tumors have unique morphologic and transcriptional features supporting their designation as a distinct entity.",
+      "journal": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+      "pubDate": "2026-12-24",
+      "year": 2026,
+      "doi": "10.1016/j.modpat.2026.101142",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240665/",
+      "firstAuthor": "Jonathan Braat",
+      "firstAffiliation": "Department of Dermatology, Feinberg School of Medicine, Northwestern University, Chicago, Illinois.",
+      "country": "",
+      "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
+      ]
+    },
+    {
+      "pmid": "43239675",
+      "title": "Cancer Risk Beliefs and Prevention Behaviors in Iowa's Agricultural Communities.",
+      "abstract": "Agricultural environments contain chemical, physical, and biological hazards that contribute to cancer risk, yet little is known about how people living and working in these settings understand cancer risk factors and engage in prevention behaviors. This study aimed to better understand cancer knowledge and beliefs in agricultural communities in Iowa. An online survey was distributed throughout Iowa via email lists and flyers through cancer control, agricultural extension, and rural health organizations. A total of 228 responses from farmers, family members, agricultural workers, and non-agricultural rural residents were analyzed. Respondents recognized established risk factors such as tobacco, asbestos, radon, diet, water contaminants, pesticides, and genetic predisposition, but were less familiar with other common carcinogens in agriculture, such as diesel exhaust and wood dust. Most participants expressed concern about agricultural exposures contributing to increased cancer risk, felt less control over risk reduction at work, and trusted healthcare providers and health organizations the most for cancer information. Many participants believed that risk reduction behaviors, including private well water testing, sun protection, personal protective equipment (PPE), and radon testing, could reduce cancer risk in agricultural settings, but fewer reported practicing these behaviors. People living and working in agricultural settings face cumulative risks from both workplace and household environments, so it is necessary to develop interventions and resources that integrate agricultural safety and health practices with rural health promotion. These findings highlight opportunities to strengthen rural cancer risk reduction through cancer control and agricultural safety and health partnerships.",
+      "journal": "Journal of agromedicine",
+      "pubDate": "2026-12-24",
+      "year": 2026,
+      "doi": "10.1080/1059924X.2026.2781389",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43239675/",
+      "firstAuthor": "Caroline S Powell",
+      "firstAffiliation": "Department of Occupational and Environmental Health, The University of Iowa, Iowa City, IA, USA.",
+      "country": "United States",
+      "language": "eng",
+      "termsMatched": [
+        "asbestos"
+      ]
+    },
+    {
+      "pmid": "43237132",
+      "title": "Pemetrexed induces salivary gland dysfunction associated with acinar degeneration and altered macrophage markers in mice.",
+      "abstract": "Pemetrexed (PMX) is a multitargeted antifolate chemotherapeutic agent widely used for the treatment of non-small cell lung cancer and malignant pleural mesothelioma; however, its effects on salivary gland structure and function remain poorly understood. This study investigated PMX-induced injury in the submandibular gland (SMG) and established an experimental model of chemotherapy-associated salivary gland dysfunction. Six-week-old BALB/c mice received daily intraperitoneal PMX injections (100&#x2009;mg/kg) for 20&#x2009;days, and SMG tissues were analyzed at days 13 and 20 to assess progressive injury. Salivary secretion was measured using pilocarpine stimulation, while histological alterations were evaluated by hematoxylin and eosin and Masson's trichrome staining. Immunofluorescence and Western blot analyses were performed to examine epithelial integrity, secretory protein expression, cellular turnover, and macrophage-associated markers. PMX treatment significantly reduced salivary secretion and SMG mass, with histological evidence of progressive acinar loss, cytoplasmic vacuolization, and increased fibrotic deposition. Expression of key salivary secretion proteins, including aquaporin-5 (Aqp5) and muscarinic acetylcholine receptor M3 (Chrm3), was markedly decreased. In addition, PMX suppressed epithelial proliferation while increasing apoptotic activity and reduced TNF-&#x3b1; expression and macrophage-associated markers at later stages. Overall, sustained PMX exposure induces progressive structural and functional damage in the SMG, providing a robust platform for investigating mechanisms of chemotherapy-associated xerostomia and for developing strategies to preserve salivary gland function.",
+      "journal": "Animal models and experimental medicine",
+      "pubDate": "2026-12-24",
+      "year": 2026,
+      "doi": "10.1002/ame2.70291",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237132/",
+      "firstAuthor": "Hin Kei Kim",
+      "firstAffiliation": "School of Medical Laser, Dankook University Graduate School, Cheonan, Republic of Korea.",
+      "country": "South Korea",
+      "language": "eng",
+      "termsMatched": [
+        "mesothelioma"
+      ]
+    },
     {
       "pmid": "43234258",
       "title": "A Four-Tier Spatial Immune Classification Integrating Tertiary Lymphoid Structures Reveals Prognostic Heterogeneity in Mesothelioma: A 22-Year Retrospective Analysis from the National Cancer Center, China.",
